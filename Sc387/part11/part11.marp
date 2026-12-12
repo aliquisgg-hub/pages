@@ -1,6 +1,6 @@
 ---
 title: Sc387(1) Part 11
-last_modified: 2025-11-25 13:54:41 +09:00
+last_modified: 2026-12-12 17:33:47 +09:00
 
 marp: true
 theme: gaia
@@ -8,7 +8,8 @@ math: katex
 paginate: true
 backgroundColor: #fff
 ---
-<link href="mymarp.css" rel="stylesheet">
+<base target="_blank">
+<link href="../mymarp.css" rel="stylesheet">
 
 <!-- _class: lead -->
 <!-- _paginate: false -->
@@ -119,3 +120,225 @@ backgroundColor: #fff
 - 雑音除去自己符号化器 (Denoising AE)
 - 縮小自己符号化器 (Contractive AE)
 -->
+___
+<!-- _class: lead -->
+<!-- _paginate: false -->
+
+# 補章
+### その他のさまざまなニューラルネットワークモデル
+
+---
+## リカレント (ニューラル) ネットワーク (RNN)
+- RNNは，出力の一部を入力に戻す (フィードバックのある)   
+  ニューラルネットワーク．下に単層RNNの概略を示す．
+  <div style="font-size:80%;">
+
+  $$
+  \boldsymbol z^{(t)} = f\left(\boldsymbol b+W\boldsymbol z^{(t-1)}+V\boldsymbol x^{(t)}\right)
+  $$
+  </div>
+
+  ###### ![h:330px](RNN1.svg)
+
+---
+<!-- _class: split -->
+## RNN の構造 (続き) 
+
+- 図では，便宜上 $\boldsymbol b,\ W,V$ を分けて書いているが，$(1,)\ \boldsymbol z^{(t-1)},\ \boldsymbol x^{(t)}$ は，この層のすべてのユニットへの入力である (入力の種類ごとに，層の中のユニットをグループ分けするわけではない) ．
+- $\boldsymbol b,\ W,V$ は，一つの行列  
+  $W^\prime=(\boldsymbol b|W|V)$ と表せる．  
+   (→ 次ページ) 
+
+![h:360px](RNN0.svg)
+
+---
+<!-- _class: split -->
+## RNN の構造 (続き) 
+
+$$
+\begin{align*}
+\boldsymbol z^{(t)}
+&= f\left(\boldsymbol b+W\boldsymbol z^{(t-1)}+V\boldsymbol x^{(t)}\right)\\[2ex]
+&= f\left((\boldsymbol b|W|V)\begin{pmatrix}1\cr\boldsymbol z^{(t-1)}\\\boldsymbol x^{(t)}\end{pmatrix}\right)\\[4ex]
+&= f\left(W^\prime\begin{pmatrix}1\cr\boldsymbol z^{(t-1)}\\\boldsymbol x^{(t)}\end{pmatrix}\right)
+\end{align*}
+$$
+
+###### ![h:360px](RNN0.svg)
+
+---
+<!-- _class: split -->
+## RNN の特徴
+
+- フィードバックの際に，単位時間の  
+  時間遅れが生じるため，外部からの  
+  入力が不変 (あるいは無し) であっても，時間と共に出力が変化しうる．  
+  $→$ 出力が単位時間ごとに変化する  
+  　&ensp;時系列データとなりうる．
+- 入力が不変で2回同じ出力が出れば，$\boldsymbol z^{(t)}=\boldsymbol z^{(t-1)}$ となるので，その後はずっと同じ出力となる (*定常状態*) ．
+
+![h:340px](RNN0.svg)
+
+---
+<!-- _class: split -->
+## RNN の特徴 (続き) 
+
+- 入力データは (単位時間ごとに変化する) 時系列データであってもよい．$\boldsymbol z^{(t-1)}$ を介して，過去の履歴 (時系列上の過去のデータ) の影響も受ける．
+
+- 過去の履歴が，ユニットの「状態」として残っている，とも考えられる．
+- その「状態」を，ある種の「記憶」ととらえることもできる．
+<!-- 時刻t-1の出力を時刻tまで覚えている，という見方もできる -->
+
+![h:340px](RNN0.svg)
+
+<!-- 
+---
+## RNN の特徴 (続き) 
+
+- 入出力とも $n$ 個の時系列データとする<!-- ($\boldsymbol z^{(0)}$ はユニットの初期値とする) - ->と，$n$ 層の FNN に展開して考えることもできる．
+
+###### ![h:360px](RNN2.svg)
+ -->
+
+---
+<!-- _class: split -->
+## RNN の特徴 (続き) 
+
+- 一般的なRNNにおいては，複数層の  
+  任意の層間にフィードバックを考えることができるので，もっと複雑な構成もありうる．
+- $\boldsymbol z^{(0)}$ (ユニット (の出力値) の初期値) のみが与えられ，入力 $(\boldsymbol x^{(t)})$ がない単層のRNNは，*相互結合型ネットワーク*と呼ばれる．
+
+![h:288px](HN1.svg)
+
+---
+## 相互結合型ネットワーク
+
+<img src="HN1.svg" style="float:right; height:252px">
+
+- $\boldsymbol z^{(0)}$ (ユニット (の出力値) の初期値) 
+  のみが与えられ，入力 $(\boldsymbol x^{(t)})$ がない単層のRNN．
+
+  $$
+  \hspace{5em}\begin{split}
+  \boldsymbol z^{(t)}&=f\left(\boldsymbol b+W\boldsymbol z^{(t-1)}\right)
+  = f\left((\boldsymbol b|W)\begin{pmatrix}1\cr\boldsymbol z^{(t-1)}\end{pmatrix}\right)\\[3ex]
+  \begin{pmatrix}z_1^{(t)}\\\vdots\\z_n^{(t)}\end{pmatrix}&=f\left(
+  	\begin{pmatrix}b_1\\\vdots\\b_n\end{pmatrix}+
+  	\begin{pmatrix}
+  		w_{11}&\cdots&w_{1n}\\
+  		\vdots&\ddots&\vdots\\
+  		w_{n1}&\cdots&w_{nn}
+  	\end{pmatrix}
+  	\begin{pmatrix}z_1^{(t-1)}\\\vdots\\z_n^{(t-1)}\end{pmatrix}
+  \right)
+  \end{split}\hspace{5em}
+  $$
+<!-- 
+  $$
+  \begin{split}
+  \boldsymbol z^{(t)}&=f\left(\boldsymbol b+W\boldsymbol z^{(t-1)}\right)\\
+  &= f\left((\boldsymbol b|W)\begin{pmatrix}1\cr\boldsymbol z^{(t-1)}\end{pmatrix}\right)
+  \end{split}
+  $$
+ -->
+
+---
+<!-- _class: split -->
+## 相互結合型ネットワーク (続き) 
+
+<div>
+
+通常，以下のような形式のものが多い．
+
+- ユニット (の出力値) の*初期値 $\boldsymbol z^{(0)}$* を  
+  *入力*と考える．
+- *定常状態の出力*が「*計算結果*」となる．
+  <!--それまでの時系列出力データにはあまり意味がない-->
+- 自己帰還 (同じユニットへのフィード   
+  バック) がない．$(w_{ii}=0)$
+- ユニット間の重みが対称的．  
+  $(w_{ji}=w_{ij},\;W^\mathsf T=W)$
+</div>
+
+![h:360px](HN2.svg)
+___
+## 相互結合型ネットワークの事例と用途
+
+-  ホップフィールドネットワーク (HN)  
+   -  最初期の相互結合型ネットワーク．入出力は $0$ か $1$ 
+   -  複数の訓練パターンを反復学習させると，入力に対して，それに  
+      最も類似した訓練パターンを出力するように動作するようになる
+   -  分類，教師なし学習 (クラスタリング) ，連想記憶等に用いられた
+-  ボルツマンマシン  
+   -  HN に確率的動作を組み合わせたもの
+   -  最適化問題，最尤推定等に用いられた
+   -  制限付きボルツマンマシンなどの派生種がある
+---
+## 畳み込みニューラルネットワーク (CNN)<br><span class="normal">(Convolutional Neural Network)</span>
+- 画像処理に特化したFNN．
+- *畳み込み層*と*プーリング層*をセットにすることが多い．
+- 畳み込み層は，画像の局所的な領域と全結合する単一ユニット（*フィルタ*）の集まりからなる．
+  - 同一チャンネル内のフィルタは，*全て共通の重みベクトル*を持つ.  
+    →　どのフィルタも*同じ局所的特徴に反応*する．
+  - 各フィルタがカバーする (全結合する)
+    局所的領域は，フィルタごとに少しずつずれていて，全フィルタで画面全体を覆う．
+---
+<!-- _class: split -->
+## 畳み込みニューラルネットワーク (続き)
+
+- プーリング層は近接するフィルタを統合して (例えば最大値や平均値を  
+  とって) *解像度を下げる*働きを持つ．  
+  →　局所的な*平行移動に対して*  
+  　　*頑健*になる．
+- 畳み込み層 + プーリング層 を1単位として*チャンネル*と呼ぶ．
+
+![h:500px](CNN.svg)
+
+---
+## 畳み込みニューラルネットワーク (続き)
+- 1つのチャンネルは同じ1つの局所的特徴に対応するので，通常は  
+  複数種類の局所的特徴を捉えるために，*複数のチャンネルを並列に*  
+  並べて，CNNの1層を構成する．
+- *下位の特徴を統合して上位の特徴を捉える*ために，一般的なCNN  
+  では，この複数チャンネルからなる層をさらに*積層*し，最終的に，  
+  中間層 (0層以上，通常全結合) と出力層 (通常全結合) を連結して  
+  構成する．
+---
+## CNNの特徴・用途など
+- (同一チャンネル，同一層のフィルタが共通の重みパラメタを持つため) 入力数（画素数）に比べて重みパラメタが少ない．そのため，学習が早く，過適合しにくい．
+- 2次元以外 (1次元，多次元) の畳み込みもありうる．
+- 画像処理に威力を発揮したが，他にもゲームや自然言語処理や時系列データ処理など，さまざまな応用がある．
+
+___
+## 雑音除去自己符号化器 (DAE)
+(Denoising AE)
+- 雑音 (ノイズ) を加えたデータを入力とし，雑音を加える前のデータを教師信号として学習させたAE
+- 入力データから雑音を取り除くネットワークが構成できる．
+  <!-- - 同じような考え方で，入力データから雑音 (だけ) を抽出するネットワークも構成できる． -->
+- 学習のさせ方によって，ホワイトノイズからデータが取り出せる?!  
+  → 画像生成AIの一部に使われたりしている
+
+※ 自己符号化器の変種には，収縮自己符号化器 (Contractive AE;  
+　 CAE) というのもあるが，詳細は略．
+___
+## 敵対的生成ネットワーク (GAN, GANs)<br><span style="font-weight:normal; font-size:26pt;">(Generative Adversarial Networks)
+- 生成ネットワーク (Generator) と識別ネットワーク (discriminator) 
+  からなる．
+  - 識別ネットワークは，入力が*生成ネットワークの出力*か*訓練データ*かを識別できるように学習する．
+  - 生成ネットワークは，ランダムノイズ等を元に，*訓練データに類似したデータ*
+    (= 訓練データと同じ確率分布を持つデータ
+    = *識別ネットワークが訓練データと誤認識するデータ*)
+    を出力するように学習する．
+---
+## 敵対的生成ネットワーク (続き)
+
+###### ![w:1152](GAN.svg)
+
+---
+## 敵対的生成ネットワーク (続き)
+応用例：
+- 低画質の画像を高画質にする
+- モノクロ画像を着色する
+- 有名画家の絵画を訓練データとして，その画家のようなタッチの画像を生成する
+  (「贋作」を生成する?！)
+など
