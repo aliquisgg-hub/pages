@@ -1,6 +1,6 @@
 ---
 title: Sc387(1) Part 11
-last_modified: 2026-12-12 17:33:47 +09:00
+last_modified: 2026-12-13 15:27:32 +09:00
 
 marp: true
 theme: gaia
@@ -20,7 +20,7 @@ backgroundColor: #fff
 <!-- _class: split -->
 ## 自己符号化器 (Auto Encoder; AE) の構造
 
--  *入力 (層) と出力層のユニットが同数の2層の* FNN
+-  *入力 (層) と出力層のユニットが同数*の*2層*の FNN
 
 -  (訓練用) 入力 $\boldsymbol x$ に対し，出力 $\boldsymbol x^\prime$ を $\boldsymbol x$ に一致させるように学習させる
 
@@ -36,7 +36,7 @@ backgroundColor: #fff
 
 -  通常，*中間層 (第1層) と出力層 (第2層) の重みを対称にする*
    $$
-   w^{(2)}_{ji}=w^{(1)}_{ij}\quad(W^{(2)}={W^{(1)}}^T)
+   w^{(2)}_{ji}=w^{(1)}_{ij}\quad(W^{(2)}={W^{(1)}}^\mathsf{T})
    $$
 
 ![h:500](ae1.svg)
@@ -57,7 +57,7 @@ backgroundColor: #fff
 ---
 ## 参考
 
--  $W^{(2)}={W^{(1)}}^T$ かつ $f^{(2)}=f^{(1)}=恒等関数$ 
+-  $W^{(2)}={W^{(1)}}^\mathsf{T}$ かつ $f^{(2)}=f^{(1)}=恒等関数$ 
    のとき，AEの学習は*主成分分析と等価* (らしい) 
 
 -  $W^{(1)}$ と $W^{(2)}$ は，重みは共通でもバイアスは異なるので，厳密には，共通の
@@ -66,7 +66,7 @@ backgroundColor: #fff
 
    $$
    W^{(1)}=(\boldsymbol w^{(1)}_{*0}|W),\quad
-   W^{(2)}=(\boldsymbol w^{(2)}_{*0}|W^T)
+   W^{(2)}=(\boldsymbol w^{(2)}_{*0}|W^\mathsf{T})
    $$
 
 ---

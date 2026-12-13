@@ -1,39 +1,68 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <svg
-   xmlns:dc="http://purl.org/dc/elements/1.1/"
-   xmlns:cc="http://creativecommons.org/ns#"
-   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-   xmlns:svg="http://www.w3.org/2000/svg"
-   xmlns="http://www.w3.org/2000/svg"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   sodipodi:docname="ae2b.svg"
-   inkscape:version="1.0 (4035a4fb49, 2020-05-01)"
-   id="svg8"
-   version="1.1"
-   viewBox="0 0 138.1125 71.437504"
+   width="522"
    height="270"
-   width="522">
+   viewBox="0 0 138.1125 71.437504"
+   version="1.1"
+   id="svg8"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   sodipodi:docname="ae2b.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:ns6="http://www.iki.fi/pav/software/textext/">
+  <sodipodi:namedview
+     inkscape:window-maximized="0"
+     inkscape:window-y="22"
+     inkscape:window-x="37"
+     inkscape:window-height="1000"
+     inkscape:window-width="1826"
+     inkscape:object-paths="true"
+     inkscape:snap-grids="true"
+     inkscape:snap-center="true"
+     inkscape:snap-text-baseline="true"
+     fit-margin-bottom="2"
+     fit-margin-right="2"
+     fit-margin-left="2"
+     fit-margin-top="2"
+     lock-margins="true"
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="1.5699938"
+     inkscape:cx="164.96881"
+     inkscape:cy="144.58656"
+     inkscape:document-units="px"
+     inkscape:current-layer="g1015"
+     inkscape:document-rotation="0"
+     showgrid="true"
+     units="px"
+     inkscape:showpageshadow="false"
+     width="1152px"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1">
+    <inkscape:grid
+       type="xygrid"
+       id="grid10"
+       originx="0"
+       originy="0"
+       spacingy="1"
+       spacingx="1"
+       units="px" />
+  </sodipodi:namedview>
   <defs
      id="defs2">
     <marker
-       inkscape:stockid="Arrow2Mend"
-       orient="auto"
-       refY="0"
-       refX="0"
+       inkscape:isstock="true"
+       style="overflow:visible"
        id="Arrow2Mend"
-       style="overflow:visible"
-       inkscape:isstock="true">
-      <path
-         id="path2065"
-         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
-         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
-         transform="scale(-0.6)" />
-    </marker>
-    <marker
-       inkscape:isstock="true"
-       style="overflow:visible"
-       id="Arrow2Mend-0"
        refX="0"
        refY="0"
        orient="auto"
@@ -41,83 +70,55 @@
       <path
          transform="scale(-0.6)"
          d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
-         style="fill:#0000ff;fill-opacity:1;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
-         id="path2065-7" />
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         id="path2065" />
     </marker>
     <marker
-       inkscape:isstock="true"
-       style="overflow:visible"
+       inkscape:stockid="Arrow2Mend"
+       orient="auto"
+       refY="0"
+       refX="0"
        id="Arrow2Mend-2"
-       refX="0"
-       refY="0"
-       orient="auto"
-       inkscape:stockid="Arrow2Mend">
+       style="overflow:visible"
+       inkscape:isstock="true">
       <path
-         transform="scale(-0.6)"
-         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         id="path2065-5"
          style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
-         id="path2065-5" />
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="scale(-0.6)" />
     </marker>
     <marker
        inkscape:stockid="Arrow2Mend"
        orient="auto"
        refY="0"
        refX="0"
-       id="Arrow2Mend-0-5"
-       style="overflow:visible"
-       inkscape:isstock="true">
-      <path
-         id="path2065-7-0"
-         style="fill:#0000ff;fill-opacity:1;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
-         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
-         transform="scale(-0.6)" />
-    </marker>
-    <marker
-       inkscape:isstock="true"
-       style="overflow:visible"
        id="Arrow2Mend-7"
-       refX="0"
-       refY="0"
-       orient="auto"
-       inkscape:stockid="Arrow2Mend">
-      <path
-         transform="scale(-0.6)"
-         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
-         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
-         id="path2065-6" />
-    </marker>
-    <marker
-       inkscape:stockid="Arrow2Mend"
-       orient="auto"
-       refY="0"
-       refX="0"
-       id="Arrow2Mend-0-7"
        style="overflow:visible"
        inkscape:isstock="true">
       <path
-         id="path2065-7-02"
-         style="fill:#0000ff;fill-opacity:1;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         id="path2065-6"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
          d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
          transform="scale(-0.6)" />
     </marker>
     <marker
-       inkscape:stockid="Arrow2Mend"
-       orient="auto"
-       refY="0"
-       refX="0"
+       inkscape:isstock="true"
+       style="overflow:visible"
        id="Arrow2Mend-7-3"
-       style="overflow:visible"
-       inkscape:isstock="true">
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="Arrow2Mend">
       <path
-         id="path2065-6-4"
-         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         transform="scale(-0.6)"
          d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
-         transform="scale(-0.6)" />
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         id="path2065-6-4" />
     </marker>
     <marker
        inkscape:isstock="true"
        style="overflow:visible"
-       id="Arrow2Mend-0-7-0"
+       id="Arrow2Mend-0-0"
        refX="0"
        refY="0"
        orient="auto"
@@ -126,18 +127,32 @@
          transform="scale(-0.6)"
          d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
          style="fill:#0000ff;fill-opacity:1;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
-         id="path2065-7-02-2" />
+         id="path2065-7-9" />
     </marker>
     <marker
        inkscape:stockid="Arrow2Mend"
        orient="auto"
        refY="0"
        refX="0"
-       id="Arrow2Mend-1-2"
+       id="Arrow2Mend-0-5-4"
        style="overflow:visible"
        inkscape:isstock="true">
       <path
-         id="path2065-2-4"
+         id="path2065-7-0-8"
+         style="fill:#0000ff;fill-opacity:1;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="scale(-0.6)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Mend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Mend-0-7-8"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         id="path2065-7-02-24"
          style="fill:#0000ff;fill-opacity:1;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
          d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
          transform="scale(-0.6)" />
@@ -145,7 +160,7 @@
     <marker
        inkscape:isstock="true"
        style="overflow:visible"
-       id="Arrow2Mend-1-2-4"
+       id="Arrow2Mend-0-7-0-5"
        refX="0"
        refY="0"
        orient="auto"
@@ -154,7 +169,35 @@
          transform="scale(-0.6)"
          d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
          style="fill:#0000ff;fill-opacity:1;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
-         id="path2065-2-4-3" />
+         id="path2065-7-02-2-5" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Mend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Mend-1-2-1"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         id="path2065-2-4-7"
+         style="fill:#0000ff;fill-opacity:1;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="scale(-0.6)" />
+    </marker>
+    <marker
+       inkscape:isstock="true"
+       style="overflow:visible"
+       id="Arrow2Mend-1-2-4-1"
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="Arrow2Mend">
+      <path
+         transform="scale(-0.6)"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         style="fill:#0000ff;fill-opacity:1;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         id="path2065-2-4-3-1" />
     </marker>
     <marker
        inkscape:isstock="true"
@@ -213,43 +256,6 @@
          transform="scale(-0.6)" />
     </marker>
   </defs>
-  <sodipodi:namedview
-     inkscape:window-maximized="1"
-     inkscape:window-y="-8"
-     inkscape:window-x="-8"
-     inkscape:window-height="1057"
-     inkscape:window-width="1857"
-     width="1152px"
-     inkscape:showpageshadow="false"
-     units="px"
-     showgrid="true"
-     inkscape:document-rotation="0"
-     inkscape:current-layer="g3098"
-     inkscape:document-units="px"
-     inkscape:cy="135"
-     inkscape:cx="261"
-     inkscape:zoom="2.2203065"
-     inkscape:pageshadow="2"
-     inkscape:pageopacity="0.0"
-     borderopacity="1.0"
-     bordercolor="#666666"
-     pagecolor="#ffffff"
-     id="base"
-     lock-margins="true"
-     fit-margin-top="2"
-     fit-margin-left="2"
-     fit-margin-right="2"
-     fit-margin-bottom="2"
-     inkscape:snap-text-baseline="true"
-     inkscape:snap-center="true"
-     inkscape:snap-grids="true"
-     inkscape:object-paths="true"
-     inkscape:snap-smooth-nodes="true"
-     inkscape:snap-object-midpoints="true">
-    <inkscape:grid
-       id="grid10"
-       type="xygrid" />
-  </sodipodi:namedview>
   <metadata
      id="metadata5">
     <rdf:RDF>
@@ -258,201 +264,954 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title></dc:title>
       </cc:Work>
     </rdf:RDF>
   </metadata>
   <g
-     id="layer1"
+     inkscape:label="レイヤー 1"
      inkscape:groupmode="layer"
-     inkscape:label="レイヤー 1">
+     id="layer1">
     <g
-       id="g3098"
-       transform="translate(-9.5249988,4.7625)">
-      <text
-         id="text4008"
-         y="61.912502"
-         x="33.337502"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.9389px;line-height:100%;font-family:'Cambria Math';-inkscape-font-specification:'Cambria Math';text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-         xml:space="preserve"><tspan
-           id="tspan4036"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Cambria Math';-inkscape-font-specification:'Cambria Math';fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583px"
-           y="61.912502"
-           x="33.337502"
-           sodipodi:role="line">𝑊<tspan
-   dx="0.37535629"
-   id="tspan4010"
-   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:65%;font-family:'Cambria Math';-inkscape-font-specification:'Cambria Math';baseline-shift:super">(1)</tspan></tspan></text>
-      <text
-         id="text4008-9-8"
-         y="9.5250006"
-         x="30.691669"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.9389px;line-height:125%;font-family:'Cambria Math';-inkscape-font-specification:'Cambria Math';text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-         xml:space="preserve"><tspan
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Cambria Math';-inkscape-font-specification:'Cambria Math';fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583px"
-           y="9.5250006"
-           x="30.691669"
-           id="tspan4006-4-9"
-           sodipodi:role="line">𝒙=𝒙<tspan
-   id="tspan4066"
-   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:65%;font-family:'Cambria Math';-inkscape-font-specification:'Cambria Math';baseline-shift:super">(1)</tspan></tspan></text>
-      <text
-         xml:space="preserve"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.9389px;line-height:125%;font-family:'Cambria Math';-inkscape-font-specification:'Cambria Math';text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-         x="57.150002"
-         y="9.5250006"
-         id="text4008-9-8-4"><tspan
-           id="tspan4093"
-           sodipodi:role="line"
-           x="57.150002"
-           y="9.5250006"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Cambria Math';-inkscape-font-specification:'Cambria Math';fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583px">𝒛<tspan
-   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.2103px;font-family:'Cambria Math';-inkscape-font-specification:'Cambria Math';baseline-shift:super;stroke-width:0.264583px"
-   id="tspan4066-6">(1)</tspan>=<tspan
-   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Cambria Math';-inkscape-font-specification:'Cambria Math';fill:#0000ff;fill-opacity:1"
-   id="tspan3705">𝒙</tspan><tspan
-   id="tspan4101"
-   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:65%;font-family:'Cambria Math';-inkscape-font-specification:'Cambria Math';baseline-shift:super;fill:#0000ff;fill-opacity:1">(2)</tspan></tspan></text>
-      <text
-         id="text4008-9-8-4-1"
-         y="5.8208337"
-         x="84.666664"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.9389px;line-height:125%;font-family:'Cambria Math';-inkscape-font-specification:'Cambria Math';text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:#0000ff;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-         xml:space="preserve"><tspan
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Cambria Math';-inkscape-font-specification:'Cambria Math';text-align:center;text-anchor:middle;fill:#0000ff;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-opacity:1"
-           y="5.8208337"
-           x="84.666664"
-           sodipodi:role="line"
-           id="tspan4093-8">𝒛<tspan
-   id="tspan4066-6-5"
-   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.2103px;font-family:'Cambria Math';-inkscape-font-specification:'Cambria Math';text-align:center;baseline-shift:super;text-anchor:middle;fill:#0000ff;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-opacity:1">(2)</tspan>=𝒙´</tspan></text>
-      <text
-         xml:space="preserve"
-         style="font-size:4.23333px;line-height:100%;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-         x="42.969982"
-         y="3.9108036"
-         id="text4008-6"><tspan
-           sodipodi:role="line"
-           x="42.969982"
-           y="3.9108036"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333px;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583px"
-           id="tspan4036-5">第1層</tspan></text>
-      <path
-         style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow2Mend)"
-         d="M 19.05,9.5249999 38.100002,13.335001"
-         id="path1034-1" />
-      <path
-         id="path1034-1-7"
-         d="M 47.625001,14.2875 66.767485,10.459004"
-         style="fill:none;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow2Mend-0)"
-         sodipodi:nodetypes="cc" />
-      <path
-         id="path1034-1-72"
-         d="m 19.050001,57.150001 19.050002,-3.81"
-         style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow2Mend-2)" />
-      <path
-         style="fill:none;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow2Mend-0-5)"
-         d="m 47.625002,52.387501 19.142483,3.828497"
-         id="path1034-1-7-5"
-         sodipodi:nodetypes="cc" />
-      <path
-         sodipodi:nodetypes="cc"
-         id="path1034-1-9"
-         d="M 19.048263,9.5220649 40.552554,48.222702"
-         style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow2Mend-7)" />
-      <path
-         sodipodi:nodetypes="cc"
-         style="fill:none;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow2Mend-0-7)"
-         d="M 47.625001,14.2875 69.124627,52.986826"
-         id="path1034-1-7-54" />
-      <path
-         style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow2Mend-7-3)"
-         d="M 19.050001,57.150001 40.554292,18.449371"
-         id="path1034-1-9-7"
-         sodipodi:nodetypes="cc" />
-      <path
-         id="path1034-1-7-54-9"
-         d="M 47.62674,52.384571 69.124635,13.68818"
-         style="fill:none;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow2Mend-0-7-0)"
-         sodipodi:nodetypes="cc" />
+       transform="translate(-9.525, 4.7625)"
+       id="g3098">
       <g
-         id="g1015"
-         transform="translate(4.9627276e-7,4.7625001)">
+         id="g1212">
+        <text
+           xml:space="preserve"
+           style="font-size:4.23333px;line-height:100%;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           x="42.969982"
+           y="2.8524699"
+           id="text4008-6"><tspan
+             sodipodi:role="line"
+             x="42.969982"
+             y="2.8524699"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333px;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583px"
+             id="tspan4036-5">第1層</tspan></text>
+        <path
+           style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow2Mend)"
+           d="M 19.049999,9.5250003 38.100001,13.335"
+           id="path1034-1" />
+        <path
+           id="path1034-1-72"
+           d="m 19.05,57.150001 19.050002,-3.81"
+           style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow2Mend-2)" />
+        <path
+           sodipodi:nodetypes="cc"
+           id="path1034-1-9"
+           d="M 19.048262,9.5220652 40.552553,48.222702"
+           style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow2Mend-7)" />
+        <path
+           style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow2Mend-7-3)"
+           d="M 19.05,57.150001 40.554291,18.449371"
+           id="path1034-1-9-7"
+           sodipodi:nodetypes="cc" />
+        <g
+           transform="translate(0, 4.7625)"
+           id="g1015"
+           style="display:inline">
+          <path
+             id="path1034-1-7"
+             d="M 47.625003,9.5249995 66.767487,5.6965035"
+             style="fill:none;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow2Mend-0-0)"
+             sodipodi:nodetypes="cc" />
+          <path
+             style="fill:none;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow2Mend-0-5-4)"
+             d="m 47.625004,47.625 19.142483,3.828497"
+             id="path1034-1-7-5"
+             sodipodi:nodetypes="cc" />
+          <path
+             sodipodi:nodetypes="cc"
+             style="fill:none;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow2Mend-0-7-8)"
+             d="M 47.625003,9.5249995 69.124629,48.224325"
+             id="path1034-1-7-54" />
+          <path
+             id="path1034-1-7-54-9"
+             d="M 47.626742,47.62207 69.124637,8.9256795"
+             style="fill:none;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow2Mend-0-7-0-5)"
+             sodipodi:nodetypes="cc" />
+          <path
+             style="fill:none;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.79375;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.79375, 2.38125;stroke-dashoffset:0;stroke-opacity:1"
+             d="M 71.437505,23.171694 V 33.978305"
+             id="path2329-1" />
+          <path
+             sodipodi:nodetypes="cc"
+             style="fill:none;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow2Mend-1-2-1)"
+             d="M 76.193577,4.5151724 H 86.512429"
+             id="path1034-1-0-7" />
+          <path
+             id="path1034-1-0-7-9"
+             d="M 76.19511,52.603337 H 86.513962"
+             style="fill:none;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow2Mend-1-2-4-1)"
+             sodipodi:nodetypes="cc" />
+          <text
+             id="text4008-6-4"
+             y="-6.0358729"
+             x="70.379166"
+             style="font-size:4.23333px;line-height:100%;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+             xml:space="preserve"><tspan
+               id="tspan4036-5-7"
+               style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333px;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#0000ff;fill-opacity:1;stroke:none;stroke-width:0.264583px"
+               y="-6.0358729"
+               x="70.379166"
+               sodipodi:role="line">（仮の）</tspan><tspan
+               style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333px;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#0000ff;fill-opacity:1;stroke:none;stroke-width:0.264583px"
+               y="-1.4871609"
+               x="70.379166"
+               sodipodi:role="line"
+               id="tspan3748">出力層</tspan></text>
+          <path
+             sodipodi:nodetypes="cc"
+             style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.396875;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#marker2500);marker-end:url(#marker1569-9-1)"
+             d="M 98.532296,4.7624994 H 105.1969"
+             id="path1453-3-92" />
+          <path
+             id="path1453-3-92-7"
+             d="M 98.532296,52.387501 H 105.1969"
+             style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.396875;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#marker2500-4);marker-end:url(#marker1569-9-1-6)"
+             sodipodi:nodetypes="cc" />
+          <rect
+             style="display:inline;opacity:0.999;fill:none;fill-opacity:1;stroke:#0000ff;stroke-width:0.529166;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+             id="rect3728-5-78"
+             width="7.6729174"
+             height="53.445831"
+             x="87.577087"
+             y="1.8520825" />
+          <path
+             id="path2329-9-6"
+             d="M 111.38959,23.171694 V 33.978305"
+             style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.79375;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.79375, 2.38125;stroke-dashoffset:0;stroke-opacity:1" />
+          <rect
+             y="1.8520834"
+             x="107.55313"
+             height="53.445831"
+             width="7.672914"
+             id="rect3728-5-7-7"
+             style="opacity:0.999;fill:none;fill-opacity:1;stroke:#ff0000;stroke-width:0.529169;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+          <path
+             id="path2329-1-4"
+             d="M 91.413546,23.171694 V 33.978305"
+             style="fill:none;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.79375;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.79375, 2.38125;stroke-dashoffset:0;stroke-opacity:1" />
+          <path
+             style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.79375;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.79375, 2.38125;stroke-dashoffset:0;stroke-opacity:1"
+             d="M 101.86459,23.171694 V 33.978305"
+             id="path2329-9-6-9" />
+          <circle
+             cy="4.7625003"
+             cx="71.4375"
+             id="path965-6"
+             style="opacity:0.999;fill:#ffffff;fill-opacity:1;stroke:#0000f1;stroke-width:0.264583;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             r="4.7625003" />
+          <circle
+             style="opacity:0.999;fill:#ffffff;fill-opacity:1;stroke:#0000f1;stroke-width:0.264583;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+             id="path965-6-5"
+             cx="71.4375"
+             cy="-52.387501"
+             r="4.7625003"
+             transform="scale(1,-1)" />
+          <g
+             id="g478-9"
+             transform="matrix(0.529166,0,0,0.529166,45.271966,0.303277)"
+             ns6:version="1.13.0"
+             ns6:texconverter="pdflatex"
+             ns6:pdfconverter="inkscape"
+             ns6:text="$\\boldsymbol{z}^{(1)}\\!\\!=\\!\\boldsymbol{x}^{(2)}$"
+             ns6:preamble="C:\Users\aliqu\AppData\Roaming\inkscape\extensions\textext\default_packages.tex"
+             ns6:scale="1.5"
+             ns6:alignment="middle center"
+             ns6:inkscapeversion="1.4.3"
+             ns6:jacobian_sqrt="0.529166"
+             style="stroke-width:0">
+            <defs
+               id="defs5444"
+               style="stroke-width:0" />
+            <g
+               fill="#000000"
+               fill-opacity="1"
+               id="g8289"
+               transform="translate(-149.134,-125.93)"
+               style="stroke-width:0">
+              <g
+                 transform="translate(148.712,134.765)"
+                 id="g1691"
+                 style="stroke-width:0">
+                <path
+                   d="m 2.40625,-3.40625 c 0.140625,0 0.265625,0 0.40625,0 0.390625,-0.015625 0.890625,-0.046875 1.28125,-0.0625 -0.28125,0.265625 -0.4375,0.421875 -1.4375,1.1875 -2.015625,1.53125 -2.234375,2.1875 -2.234375,2.21875 0,0.140625 0.140625,0.140625 0.21875,0.140625 0.171875,0 0.171875,-0.015625 0.25,-0.109375 0.359375,-0.5 0.71875,-0.5625 0.890625,-0.5625 0.265625,0 0.484375,0.171875 0.640625,0.28125 0.3125,0.21875 0.5625,0.390625 0.9375,0.390625 1.109375,0 1.84375,-1.21875 1.84375,-1.59375 0,-0.140625 -0.171875,-0.140625 -0.234375,-0.140625 -0.078125,0 -0.1875,0 -0.21875,0.09375 -0.078125,0.1875 -0.1875,0.4375 -0.859375,0.515625 -0.046875,0.015625 -2,0.09375 -2.21875,0.09375 0.28125,-0.265625 0.4375,-0.421875 1.453125,-1.1875 2.015625,-1.53125 2.234375,-2.1875 2.234375,-2.21875 C 5.359375,-4.5 5.21875,-4.5 5.140625,-4.5 c -0.15625,0 -0.171875,0 -0.234375,0.09375 -0.234375,0.34375 -0.4375,0.578125 -0.671875,0.578125 -0.25,0 -0.46875,-0.15625 -0.703125,-0.3125 C 3.296875,-4.328125 3.046875,-4.5 2.671875,-4.5 c -0.875,0 -1.453125,0.875 -1.453125,1.1875 0,0.140625 0.171875,0.140625 0.25,0.140625 0.09375,0 0.203125,0 0.21875,-0.125 C 1.828125,-3.375 1.90625,-3.375 2.203125,-3.40625 Z m 0,0"
+                   id="path47"
+                   style="stroke-width:0" />
+              </g>
+            </g>
+            <g
+               fill="#000000"
+               fill-opacity="1"
+               id="g2021"
+               transform="translate(-149.134,-125.93)"
+               style="stroke-width:0">
+              <g
+                 transform="translate(154.662,131.149)"
+                 id="g840"
+                 style="stroke-width:0">
+                <path
+                   d="M 2.46875,-5.21875 C 1.15625,-4.296875 0.796875,-2.8125 0.796875,-1.75 c 0,0.984375 0.296875,2.515625 1.671875,3.484375 0.0625,0 0.140625,0 0.140625,-0.078125 0,-0.046875 -0.015625,-0.0625 -0.0625,-0.109375 C 1.609375,0.703125 1.28125,-0.46875 1.28125,-1.734375 1.28125,-3.625 2,-4.546875 2.5625,-5.0625 2.59375,-5.09375 2.609375,-5.109375 2.609375,-5.140625 2.609375,-5.21875 2.53125,-5.21875 2.46875,-5.21875 Z m 0,0"
+                   id="path10"
+                   style="stroke-width:0" />
+              </g>
+              <g
+                 transform="translate(157.775,131.149)"
+                 id="g458"
+                 style="stroke-width:0">
+                <path
+                   d="m 2.328125,-4.4375 c 0,-0.1875 0,-0.1875 -0.203125,-0.1875 -0.453125,0.4375 -1.078125,0.4375 -1.359375,0.4375 v 0.25 c 0.15625,0 0.625,0 1,-0.1875 v 3.546875 c 0,0.234375 0,0.328125 -0.6875,0.328125 H 0.8125 V 0 c 0.125,0 0.984375,-0.03125 1.234375,-0.03125 0.21875,0 1.09375,0.03125 1.25,0.03125 V -0.25 H 3.03125 c -0.703125,0 -0.703125,-0.09375 -0.703125,-0.328125 z m 0,0"
+                   id="path5991"
+                   style="stroke-width:0" />
+              </g>
+              <g
+                 transform="translate(161.747,131.149)"
+                 id="g4074"
+                 style="stroke-width:0">
+                <path
+                   d="m 0.625,-5.21875 c -0.046875,0 -0.125,0 -0.125,0.078125 0,0.03125 0.015625,0.046875 0.0625,0.109375 0.59375,0.546875 1.265625,1.484375 1.265625,3.28125 0,1.453125 -0.453125,2.5625 -1.203125,3.234375 -0.125,0.125 -0.125,0.125 -0.125,0.171875 0,0.03125 0.015625,0.078125 0.078125,0.078125 0.09375,0 0.75,-0.453125 1.21875,-1.328125 0.296875,-0.578125 0.5,-1.328125 0.5,-2.140625 C 2.296875,-2.71875 2,-4.25 0.625,-5.21875 Z m 0,0"
+                   id="path2344"
+                   style="stroke-width:0" />
+              </g>
+            </g>
+            <g
+               fill="#000000"
+               fill-opacity="1"
+               id="g8197"
+               transform="translate(-149.134,-125.93)"
+               style="stroke-width:0">
+              <g
+                 transform="translate(164.805,134.765)"
+                 id="g2405"
+                 style="stroke-width:0">
+                <path
+                   d="m 6.84375,-3.265625 c 0.15625,0 0.34375,0 0.34375,-0.1875 C 7.1875,-3.65625 7,-3.65625 6.859375,-3.65625 h -5.96875 c -0.140625,0 -0.328125,0 -0.328125,0.203125 0,0.1875 0.1875,0.1875 0.328125,0.1875 z m 0.015625,1.9375 c 0.140625,0 0.328125,0 0.328125,-0.203125 0,-0.1875 -0.1875,-0.1875 -0.34375,-0.1875 H 0.890625 c -0.140625,0 -0.328125,0 -0.328125,0.1875 0,0.203125 0.1875,0.203125 0.328125,0.203125 z m 0,0"
+                   id="path8643"
+                   style="stroke-width:0" />
+              </g>
+            </g>
+            <g
+               fill="#000000"
+               fill-opacity="1"
+               id="g6933"
+               transform="translate(-149.134,-125.93)"
+               style="stroke-width:0;fill:#0000ff;fill-opacity:1">
+              <g
+                 transform="translate(173.66,134.765)"
+                 id="g2980"
+                 style="stroke-width:0;fill:#0000ff;fill-opacity:1">
+                <path
+                   d="m 5.34375,-4 c -0.359375,0.109375 -0.53125,0.4375 -0.53125,0.6875 0,0.21875 0.15625,0.46875 0.484375,0.46875 0.359375,0 0.71875,-0.296875 0.71875,-0.78125 C 6.015625,-4.15625 5.5,-4.5 4.890625,-4.5 4.3125,-4.5 3.953125,-4.078125 3.8125,-3.890625 3.5625,-4.3125 3.015625,-4.5 2.4375,-4.5 c -1.25,0 -1.921875,1.21875 -1.921875,1.546875 0,0.140625 0.140625,0.140625 0.234375,0.140625 0.125,0 0.1875,0 0.234375,-0.125 0.28125,-0.90625 1,-1.203125 1.40625,-1.203125 0.375,0 0.5625,0.171875 0.5625,0.484375 0,0.203125 -0.140625,0.75 -0.234375,1.109375 L 2.375,-1.1875 c -0.140625,0.609375 -0.5,0.90625 -0.84375,0.90625 -0.046875,0 -0.28125,0 -0.46875,-0.140625 0.359375,-0.109375 0.53125,-0.453125 0.53125,-0.6875 0,-0.21875 -0.171875,-0.46875 -0.5,-0.46875 -0.34375,0 -0.71875,0.296875 -0.71875,0.78125 0,0.53125 0.53125,0.875 1.140625,0.875 0.5625,0 0.9375,-0.421875 1.0625,-0.609375 0.25,0.421875 0.8125,0.609375 1.375,0.609375 1.265625,0 1.9375,-1.21875 1.9375,-1.546875 0,-0.140625 -0.15625,-0.140625 -0.234375,-0.140625 -0.125,0 -0.1875,0 -0.234375,0.125 -0.28125,0.90625 -1,1.203125 -1.421875,1.203125 -0.375,0 -0.546875,-0.171875 -0.546875,-0.5 0,-0.203125 0.125,-0.734375 0.21875,-1.109375 0.0625,-0.25 0.296875,-1.1875 0.34375,-1.34375 0.15625,-0.609375 0.5,-0.90625 0.84375,-0.90625 0.0625,0 0.28125,0 0.484375,0.140625 z m 0,0"
+                   id="path8371"
+                   style="stroke-width:0;fill:#0000ff;fill-opacity:1" />
+              </g>
+            </g>
+            <g
+               fill="#000000"
+               fill-opacity="1"
+               id="g9552"
+               transform="translate(-149.134,-125.93)"
+               style="stroke-width:0;fill:#0000ff;fill-opacity:1">
+              <g
+                 transform="translate(180.226,131.149)"
+                 id="g560"
+                 style="stroke-width:0;fill:#0000ff;fill-opacity:1">
+                <path
+                   d="M 2.46875,-5.21875 C 1.15625,-4.296875 0.796875,-2.8125 0.796875,-1.75 c 0,0.984375 0.296875,2.515625 1.671875,3.484375 0.0625,0 0.140625,0 0.140625,-0.078125 0,-0.046875 -0.015625,-0.0625 -0.0625,-0.109375 C 1.609375,0.703125 1.28125,-0.46875 1.28125,-1.734375 1.28125,-3.625 2,-4.546875 2.5625,-5.0625 2.59375,-5.09375 2.609375,-5.109375 2.609375,-5.140625 2.609375,-5.21875 2.53125,-5.21875 2.46875,-5.21875 Z m 0,0"
+                   id="path9303"
+                   style="stroke-width:0;fill:#0000ff;fill-opacity:1" />
+              </g>
+              <g
+                 transform="translate(183.339,131.149)"
+                 id="g2003"
+                 style="stroke-width:0;fill:#0000ff;fill-opacity:1">
+                <path
+                   d="M 3.515625,-1.265625 H 3.28125 c -0.015625,0.15625 -0.09375,0.5625 -0.1875,0.625 C 3.046875,-0.59375 2.515625,-0.59375 2.40625,-0.59375 H 1.125 c 0.734375,-0.640625 0.984375,-0.84375 1.390625,-1.171875 0.515625,-0.40625 1,-0.84375 1,-1.5 0,-0.84375 -0.734375,-1.359375 -1.625,-1.359375 -0.859375,0 -1.453125,0.609375 -1.453125,1.25 0,0.34375 0.296875,0.390625 0.375,0.390625 0.15625,0 0.359375,-0.125 0.359375,-0.375 0,-0.125 -0.046875,-0.375 -0.40625,-0.375 C 0.984375,-4.21875 1.453125,-4.375 1.78125,-4.375 c 0.703125,0 1.0625,0.546875 1.0625,1.109375 0,0.609375 -0.4375,1.078125 -0.65625,1.328125 L 0.515625,-0.265625 C 0.4375,-0.203125 0.4375,-0.1875 0.4375,0 h 2.875 z m 0,0"
+                   id="path4373"
+                   style="stroke-width:0;fill:#0000ff;fill-opacity:1" />
+              </g>
+              <g
+                 transform="translate(187.311,131.149)"
+                 id="g9735"
+                 style="stroke-width:0;fill:#0000ff;fill-opacity:1">
+                <path
+                   d="m 0.625,-5.21875 c -0.046875,0 -0.125,0 -0.125,0.078125 0,0.03125 0.015625,0.046875 0.0625,0.109375 0.59375,0.546875 1.265625,1.484375 1.265625,3.28125 0,1.453125 -0.453125,2.5625 -1.203125,3.234375 -0.125,0.125 -0.125,0.125 -0.125,0.171875 0,0.03125 0.015625,0.078125 0.078125,0.078125 0.09375,0 0.75,-0.453125 1.21875,-1.328125 0.296875,-0.578125 0.5,-1.328125 0.5,-2.140625 C 2.296875,-2.71875 2,-4.25 0.625,-5.21875 Z m 0,0"
+                   id="path2483"
+                   style="stroke-width:0;fill:#0000ff;fill-opacity:1" />
+              </g>
+            </g>
+          </g>
+          <g
+             id="g478-9-2"
+             transform="matrix(0.529166,0,0,0.529166,76.904166,-3.6656697)"
+             ns6:version="1.13.0"
+             ns6:texconverter="pdflatex"
+             ns6:pdfconverter="inkscape"
+             ns6:text="$\\boldsymbol{z}^{(2)}\\!\\!=\\!\\boldsymbol{x}^\\prime$"
+             ns6:preamble="C:\Users\aliqu\AppData\Roaming\inkscape\extensions\textext\default_packages.tex"
+             ns6:scale="1.5"
+             ns6:alignment="middle center"
+             ns6:inkscapeversion="1.4.3"
+             ns6:jacobian_sqrt="0.529166"
+             style="display:inline;fill:#0000ff;fill-opacity:1;stroke-width:0">
+            <defs
+               id="defs7216"
+               style="stroke-width:0" />
+            <g
+               fill="#000000"
+               fill-opacity="1"
+               id="g6696"
+               transform="translate(-149.134,-125.93)"
+               style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+              <g
+                 transform="translate(148.712,134.765)"
+                 id="g9359"
+                 style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+                <path
+                   d="m 2.40625,-3.40625 c 0.140625,0 0.265625,0 0.40625,0 0.390625,-0.015625 0.890625,-0.046875 1.28125,-0.0625 -0.28125,0.265625 -0.4375,0.421875 -1.4375,1.1875 -2.015625,1.53125 -2.234375,2.1875 -2.234375,2.21875 0,0.140625 0.140625,0.140625 0.21875,0.140625 0.171875,0 0.171875,-0.015625 0.25,-0.109375 0.359375,-0.5 0.71875,-0.5625 0.890625,-0.5625 0.265625,0 0.484375,0.171875 0.640625,0.28125 0.3125,0.21875 0.5625,0.390625 0.9375,0.390625 1.109375,0 1.84375,-1.21875 1.84375,-1.59375 0,-0.140625 -0.171875,-0.140625 -0.234375,-0.140625 -0.078125,0 -0.1875,0 -0.21875,0.09375 -0.078125,0.1875 -0.1875,0.4375 -0.859375,0.515625 -0.046875,0.015625 -2,0.09375 -2.21875,0.09375 0.28125,-0.265625 0.4375,-0.421875 1.453125,-1.1875 2.015625,-1.53125 2.234375,-2.1875 2.234375,-2.21875 C 5.359375,-4.5 5.21875,-4.5 5.140625,-4.5 c -0.15625,0 -0.171875,0 -0.234375,0.09375 -0.234375,0.34375 -0.4375,0.578125 -0.671875,0.578125 -0.25,0 -0.46875,-0.15625 -0.703125,-0.3125 C 3.296875,-4.328125 3.046875,-4.5 2.671875,-4.5 c -0.875,0 -1.453125,0.875 -1.453125,1.1875 0,0.140625 0.171875,0.140625 0.25,0.140625 0.09375,0 0.203125,0 0.21875,-0.125 C 1.828125,-3.375 1.90625,-3.375 2.203125,-3.40625 Z m 0,0"
+                   id="path9890"
+                   style="fill:#0000ff;fill-opacity:1;stroke-width:0" />
+              </g>
+            </g>
+            <g
+               fill="#000000"
+               fill-opacity="1"
+               id="g8483"
+               transform="translate(-149.134,-125.93)"
+               style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+              <g
+                 transform="translate(154.662,131.149)"
+                 id="g4536"
+                 style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+                <path
+                   d="M 2.46875,-5.21875 C 1.15625,-4.296875 0.796875,-2.8125 0.796875,-1.75 c 0,0.984375 0.296875,2.515625 1.671875,3.484375 0.0625,0 0.140625,0 0.140625,-0.078125 0,-0.046875 -0.015625,-0.0625 -0.0625,-0.109375 C 1.609375,0.703125 1.28125,-0.46875 1.28125,-1.734375 1.28125,-3.625 2,-4.546875 2.5625,-5.0625 2.59375,-5.09375 2.609375,-5.109375 2.609375,-5.140625 2.609375,-5.21875 2.53125,-5.21875 2.46875,-5.21875 Z m 0,0"
+                   id="path8012"
+                   style="fill:#0000ff;fill-opacity:1;stroke-width:0" />
+              </g>
+              <g
+                 transform="translate(157.775,131.149)"
+                 id="g4323"
+                 style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+                <path
+                   d="M 3.515625,-1.265625 H 3.28125 c -0.015625,0.15625 -0.09375,0.5625 -0.1875,0.625 C 3.046875,-0.59375 2.515625,-0.59375 2.40625,-0.59375 H 1.125 c 0.734375,-0.640625 0.984375,-0.84375 1.390625,-1.171875 0.515625,-0.40625 1,-0.84375 1,-1.5 0,-0.84375 -0.734375,-1.359375 -1.625,-1.359375 -0.859375,0 -1.453125,0.609375 -1.453125,1.25 0,0.34375 0.296875,0.390625 0.375,0.390625 0.15625,0 0.359375,-0.125 0.359375,-0.375 0,-0.125 -0.046875,-0.375 -0.40625,-0.375 C 0.984375,-4.21875 1.453125,-4.375 1.78125,-4.375 c 0.703125,0 1.0625,0.546875 1.0625,1.109375 0,0.609375 -0.4375,1.078125 -0.65625,1.328125 L 0.515625,-0.265625 C 0.4375,-0.203125 0.4375,-0.1875 0.4375,0 h 2.875 z m 0,0"
+                   id="path3554"
+                   style="fill:#0000ff;fill-opacity:1;stroke-width:0" />
+              </g>
+              <g
+                 transform="translate(161.747,131.149)"
+                 id="g3036"
+                 style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+                <path
+                   d="m 0.625,-5.21875 c -0.046875,0 -0.125,0 -0.125,0.078125 0,0.03125 0.015625,0.046875 0.0625,0.109375 0.59375,0.546875 1.265625,1.484375 1.265625,3.28125 0,1.453125 -0.453125,2.5625 -1.203125,3.234375 -0.125,0.125 -0.125,0.125 -0.125,0.171875 0,0.03125 0.015625,0.078125 0.078125,0.078125 0.09375,0 0.75,-0.453125 1.21875,-1.328125 0.296875,-0.578125 0.5,-1.328125 0.5,-2.140625 C 2.296875,-2.71875 2,-4.25 0.625,-5.21875 Z m 0,0"
+                   id="path3135"
+                   style="fill:#0000ff;fill-opacity:1;stroke-width:0" />
+              </g>
+            </g>
+            <g
+               fill="#000000"
+               fill-opacity="1"
+               id="g7417"
+               transform="translate(-149.134,-125.93)"
+               style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+              <g
+                 transform="translate(164.805,134.765)"
+                 id="g9013"
+                 style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+                <path
+                   d="m 6.84375,-3.265625 c 0.15625,0 0.34375,0 0.34375,-0.1875 C 7.1875,-3.65625 7,-3.65625 6.859375,-3.65625 h -5.96875 c -0.140625,0 -0.328125,0 -0.328125,0.203125 0,0.1875 0.1875,0.1875 0.328125,0.1875 z m 0.015625,1.9375 c 0.140625,0 0.328125,0 0.328125,-0.203125 0,-0.1875 -0.1875,-0.1875 -0.34375,-0.1875 H 0.890625 c -0.140625,0 -0.328125,0 -0.328125,0.1875 0,0.203125 0.1875,0.203125 0.328125,0.203125 z m 0,0"
+                   id="path5215"
+                   style="fill:#0000ff;fill-opacity:1;stroke-width:0" />
+              </g>
+            </g>
+            <g
+               fill="#000000"
+               fill-opacity="1"
+               id="g2316"
+               transform="translate(-149.134,-125.93)"
+               style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+              <g
+                 transform="translate(173.66,134.765)"
+                 id="g6351"
+                 style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+                <path
+                   d="m 5.34375,-4 c -0.359375,0.109375 -0.53125,0.4375 -0.53125,0.6875 0,0.21875 0.15625,0.46875 0.484375,0.46875 0.359375,0 0.71875,-0.296875 0.71875,-0.78125 C 6.015625,-4.15625 5.5,-4.5 4.890625,-4.5 4.3125,-4.5 3.953125,-4.078125 3.8125,-3.890625 3.5625,-4.3125 3.015625,-4.5 2.4375,-4.5 c -1.25,0 -1.921875,1.21875 -1.921875,1.546875 0,0.140625 0.140625,0.140625 0.234375,0.140625 0.125,0 0.1875,0 0.234375,-0.125 0.28125,-0.90625 1,-1.203125 1.40625,-1.203125 0.375,0 0.5625,0.171875 0.5625,0.484375 0,0.203125 -0.140625,0.75 -0.234375,1.109375 L 2.375,-1.1875 c -0.140625,0.609375 -0.5,0.90625 -0.84375,0.90625 -0.046875,0 -0.28125,0 -0.46875,-0.140625 0.359375,-0.109375 0.53125,-0.453125 0.53125,-0.6875 0,-0.21875 -0.171875,-0.46875 -0.5,-0.46875 -0.34375,0 -0.71875,0.296875 -0.71875,0.78125 0,0.53125 0.53125,0.875 1.140625,0.875 0.5625,0 0.9375,-0.421875 1.0625,-0.609375 0.25,0.421875 0.8125,0.609375 1.375,0.609375 1.265625,0 1.9375,-1.21875 1.9375,-1.546875 0,-0.140625 -0.15625,-0.140625 -0.234375,-0.140625 -0.125,0 -0.1875,0 -0.234375,0.125 -0.28125,0.90625 -1,1.203125 -1.421875,1.203125 -0.375,0 -0.546875,-0.171875 -0.546875,-0.5 0,-0.203125 0.125,-0.734375 0.21875,-1.109375 0.0625,-0.25 0.296875,-1.1875 0.34375,-1.34375 0.15625,-0.609375 0.5,-0.90625 0.84375,-0.90625 0.0625,0 0.28125,0 0.484375,0.140625 z m 0,0"
+                   id="path7875"
+                   style="fill:#0000ff;fill-opacity:1;stroke-width:0" />
+              </g>
+            </g>
+            <g
+               fill="#000000"
+               fill-opacity="1"
+               id="g1078"
+               transform="translate(-149.134,-125.93)"
+               style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+              <g
+                 transform="translate(180.226,131.149)"
+                 id="g3027"
+                 style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+                <path
+                   d="m 2.015625,-3.296875 c 0.0625,-0.109375 0.0625,-0.171875 0.0625,-0.21875 0,-0.21875 -0.1875,-0.375 -0.40625,-0.375 -0.265625,0 -0.34375,0.21875 -0.375,0.328125 L 0.375,-0.546875 c -0.015625,0.015625 -0.046875,0.09375 -0.046875,0.109375 0,0.078125 0.21875,0.15625 0.28125,0.15625 0.046875,0 0.046875,-0.015625 0.09375,-0.125 z m 0,0"
+                   id="path7656"
+                   style="fill:#0000ff;fill-opacity:1;stroke-width:0" />
+              </g>
+            </g>
+          </g>
+          <g
+             id="g2399-2"
+             transform="matrix(0.529167,0,0,0.529167,52.751935,52.771361)"
+             ns6:version="1.13.0"
+             ns6:texconverter="pdflatex"
+             ns6:pdfconverter="inkscape"
+             ns6:text="${W^{(1)}\\!}^\\mathsf{T}$"
+             ns6:preamble="C:\Users\aliqu\AppData\Roaming\inkscape\extensions\textext\default_packages.tex"
+             ns6:scale="1.5"
+             ns6:alignment="middle center"
+             ns6:inkscapeversion="1.4.3"
+             ns6:jacobian_sqrt="0.529167"
+             style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+            <defs
+               id="defs2360"
+               style="fill:#0000ff;fill-opacity:1;stroke-width:0" />
+            <g
+               fill-opacity="1"
+               id="g4429"
+               transform="translate(-149.259,-124.864)"
+               style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+              <g
+                 transform="translate(148.712,136.028)"
+                 id="g4516"
+                 style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+                <path
+                   d="m 9.140625,-5.65625 c 0.25,-0.4375 0.484375,-0.796875 1.125,-0.84375 0.07813,-0.015625 0.1875,-0.015625 0.1875,-0.203125 0,-0.03125 -0.04687,-0.109375 -0.125,-0.109375 -0.234375,0 -0.515625,0.03125 -0.765625,0.03125 -0.34375,0 -0.703125,-0.03125 -1.046875,-0.03125 -0.046875,0 -0.1875,0 -0.1875,0.1875 0,0.109375 0.09375,0.125 0.15625,0.125 0.234375,0.015625 0.59375,0.09375 0.59375,0.390625 0,0.109375 -0.0625,0.1875 -0.140625,0.328125 L 6.25,-1.09375 5.875,-6.03125 c 0,-0.203125 -0.015625,-0.453125 0.703125,-0.46875 0.171875,0 0.265625,0 0.265625,-0.203125 0,-0.09375 -0.109375,-0.109375 -0.140625,-0.109375 -0.40625,0 -0.828125,0.03125 -1.21875,0.03125 -0.234375,0 -0.8125,-0.03125 -1.046875,-0.03125 -0.0625,0 -0.1875,0 -0.1875,0.203125 C 4.25,-6.5 4.34375,-6.5 4.484375,-6.5 4.921875,-6.5 5,-6.4375 5.015625,-6.25 l 0.0625,0.765625 -2.53125,4.390625 -0.375,-5.046875 c 0,-0.125 0,-0.34375 0.765625,-0.359375 0.09375,0 0.203125,0 0.203125,-0.203125 C 3.140625,-6.8125 3.015625,-6.8125 3,-6.8125 c -0.390625,0 -0.8125,0.03125 -1.21875,0.03125 -0.359375,0 -0.71875,-0.03125 -1.046875,-0.03125 -0.0625,0 -0.1875,0 -0.1875,0.1875 0,0.125 0.09375,0.125 0.25,0.125 0.5,0 0.515625,0.09375 0.53125,0.375 l 0.453125,6.078125 c 0,0.1875 0.015625,0.265625 0.15625,0.265625 0.109375,0 0.140625,-0.0625 0.234375,-0.203125 l 2.9375,-5.09375 0.359375,5.03125 C 5.5,0.171875 5.515625,0.21875 5.625,0.21875 c 0.140625,0 0.203125,-0.09375 0.25,-0.1875 z m 0,0"
+                   id="path9529"
+                   style="fill:#0000ff;fill-opacity:1;stroke-width:0" />
+              </g>
+            </g>
+            <g
+               fill-opacity="1"
+               id="g2113"
+               transform="translate(-149.259,-124.864)"
+               style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+              <g
+                 transform="translate(159.505,132.412)"
+                 id="g5042"
+                 style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+                <path
+                   d="M 2.46875,-5.21875 C 1.15625,-4.296875 0.796875,-2.8125 0.796875,-1.75 c 0,0.984375 0.296875,2.515625 1.671875,3.484375 0.0625,0 0.140625,0 0.140625,-0.078125 0,-0.046875 -0.015625,-0.0625 -0.0625,-0.109375 C 1.609375,0.703125 1.28125,-0.46875 1.28125,-1.734375 1.28125,-3.625 2,-4.546875 2.5625,-5.0625 2.59375,-5.09375 2.609375,-5.109375 2.609375,-5.140625 2.609375,-5.21875 2.53125,-5.21875 2.46875,-5.21875 Z m 0,0"
+                   id="path6005"
+                   style="fill:#0000ff;fill-opacity:1;stroke-width:0" />
+              </g>
+              <g
+                 transform="translate(162.618,132.412)"
+                 id="g7650"
+                 style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+                <path
+                   d="m 2.328125,-4.4375 c 0,-0.1875 0,-0.1875 -0.203125,-0.1875 -0.453125,0.4375 -1.078125,0.4375 -1.359375,0.4375 v 0.25 c 0.15625,0 0.625,0 1,-0.1875 v 3.546875 c 0,0.234375 0,0.328125 -0.6875,0.328125 H 0.8125 V 0 c 0.125,0 0.984375,-0.03125 1.234375,-0.03125 0.21875,0 1.09375,0.03125 1.25,0.03125 V -0.25 H 3.03125 c -0.703125,0 -0.703125,-0.09375 -0.703125,-0.328125 z m 0,0"
+                   id="path6252"
+                   style="fill:#0000ff;fill-opacity:1;stroke-width:0" />
+              </g>
+              <g
+                 transform="translate(166.59,132.412)"
+                 id="g2540"
+                 style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+                <path
+                   d="m 0.625,-5.21875 c -0.046875,0 -0.125,0 -0.125,0.078125 0,0.03125 0.015625,0.046875 0.0625,0.109375 0.59375,0.546875 1.265625,1.484375 1.265625,3.28125 0,1.453125 -0.453125,2.5625 -1.203125,3.234375 -0.125,0.125 -0.125,0.125 -0.125,0.171875 0,0.03125 0.015625,0.078125 0.078125,0.078125 0.09375,0 0.75,-0.453125 1.21875,-1.328125 0.296875,-0.578125 0.5,-1.328125 0.5,-2.140625 C 2.296875,-2.71875 2,-4.25 0.625,-5.21875 Z m 0,0"
+                   id="path6661"
+                   style="fill:#0000ff;fill-opacity:1;stroke-width:0" />
+              </g>
+            </g>
+            <g
+               fill-opacity="1"
+               id="g5449"
+               transform="translate(-149.259,-124.864)"
+               style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+              <g
+                 transform="translate(168.541,129.645)"
+                 id="g8523"
+                 style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+                <path
+                   d="m 2.875,-4.3125 h 0.65625 c 0.078125,0 0.171875,0.015625 0.25,0.015625 h 1 V -4.78125 H 0.265625 v 0.484375 h 1 c 0.09375,0 0.171875,-0.015625 0.25,-0.015625 h 0.65625 V 0 H 2.875 Z m 0,0"
+                   id="path3513"
+                   style="fill:#0000ff;fill-opacity:1;stroke-width:0" />
+              </g>
+            </g>
+          </g>
+          <g
+             id="g6575"
+             transform="matrix(0.529167,0,0,0.529167,109.05113,4.0603585)"
+             ns6:version="1.13.0"
+             ns6:texconverter="pdflatex"
+             ns6:pdfconverter="inkscape"
+             ns6:text="$x_1$"
+             ns6:preamble="C:\Users\aliqu\AppData\Roaming\inkscape\extensions\textext\default_packages.tex"
+             ns6:scale="1.5"
+             ns6:alignment="middle center"
+             ns6:inkscapeversion="1.4.3"
+             ns6:jacobian_sqrt="0.529167">
+            <defs
+               id="defs9347" />
+            <g
+               fill="#000000"
+               fill-opacity="1"
+               id="g9506"
+               transform="translate(-149.009,-130.359)">
+              <g
+                 transform="translate(148.712,134.765)"
+                 id="g347">
+                <path
+                   d="M 3.328125,-3.015625 C 3.390625,-3.265625 3.625,-4.1875 4.3125,-4.1875 c 0.046875,0 0.296875,0 0.5,0.125 C 4.53125,-4 4.34375,-3.765625 4.34375,-3.515625 c 0,0.15625 0.109375,0.34375 0.375,0.34375 0.21875,0 0.53125,-0.171875 0.53125,-0.578125 0,-0.515625 -0.578125,-0.65625 -0.921875,-0.65625 -0.578125,0 -0.921875,0.53125 -1.046875,0.75 -0.25,-0.65625 -0.78125,-0.75 -1.078125,-0.75 -1.03125,0 -1.609375,1.28125 -1.609375,1.53125 0,0.109375 0.109375,0.109375 0.125,0.109375 0.078125,0 0.109375,-0.03125 0.125,-0.109375 0.34375,-1.0625 1,-1.3125 1.34375,-1.3125 0.1875,0 0.53125,0.09375 0.53125,0.671875 0,0.3125 -0.171875,0.96875 -0.53125,2.375 -0.15625,0.609375 -0.515625,1.03125 -0.953125,1.03125 -0.0625,0 -0.28125,0 -0.5,-0.125 0.25,-0.0625 0.46875,-0.265625 0.46875,-0.546875 0,-0.265625 -0.21875,-0.34375 -0.359375,-0.34375 -0.3125,0 -0.546875,0.25 -0.546875,0.578125 0,0.453125 0.484375,0.65625 0.921875,0.65625 0.671875,0 1.03125,-0.703125 1.046875,-0.75 0.125,0.359375 0.484375,0.75 1.078125,0.75 1.03125,0 1.59375,-1.28125 1.59375,-1.53125 0,-0.109375 -0.078125,-0.109375 -0.109375,-0.109375 -0.09375,0 -0.109375,0.046875 -0.140625,0.109375 -0.328125,1.078125 -1,1.3125 -1.3125,1.3125 -0.390625,0 -0.546875,-0.3125 -0.546875,-0.65625 0,-0.21875 0.046875,-0.4375 0.15625,-0.875 z m 0,0"
+                   id="path1997" />
+              </g>
+            </g>
+            <g
+               fill="#000000"
+               fill-opacity="1"
+               id="g5196"
+               transform="translate(-149.009,-130.359)">
+              <g
+                 transform="translate(154.406,136.259)"
+                 id="g1555">
+                <path
+                   d="m 2.328125,-4.4375 c 0,-0.1875 0,-0.1875 -0.203125,-0.1875 -0.453125,0.4375 -1.078125,0.4375 -1.359375,0.4375 v 0.25 c 0.15625,0 0.625,0 1,-0.1875 v 3.546875 c 0,0.234375 0,0.328125 -0.6875,0.328125 H 0.8125 V 0 c 0.125,0 0.984375,-0.03125 1.234375,-0.03125 0.21875,0 1.09375,0.03125 1.25,0.03125 V -0.25 H 3.03125 c -0.703125,0 -0.703125,-0.09375 -0.703125,-0.328125 z m 0,0"
+                   id="path4356" />
+              </g>
+            </g>
+          </g>
+          <g
+             id="g6575-1"
+             transform="matrix(0.529167,0,0,0.529167,108.97861,50.722507)"
+             ns6:version="1.13.0"
+             ns6:texconverter="pdflatex"
+             ns6:pdfconverter="inkscape"
+             ns6:text="$x_n$"
+             ns6:preamble="C:\Users\aliqu\AppData\Roaming\inkscape\extensions\textext\default_packages.tex"
+             ns6:scale="1.5"
+             ns6:alignment="middle center"
+             ns6:inkscapeversion="1.4.3"
+             ns6:jacobian_sqrt="0.529167"
+             style="stroke-width:0">
+            <defs
+               id="defs3545"
+               style="stroke-width:0" />
+            <g
+               fill="#000000"
+               fill-opacity="1"
+               id="g5167"
+               transform="translate(-149.009,-130.359)"
+               style="stroke-width:0">
+              <g
+                 transform="translate(148.712,134.765)"
+                 id="g1717"
+                 style="stroke-width:0">
+                <path
+                   d="M 3.328125,-3.015625 C 3.390625,-3.265625 3.625,-4.1875 4.3125,-4.1875 c 0.046875,0 0.296875,0 0.5,0.125 C 4.53125,-4 4.34375,-3.765625 4.34375,-3.515625 c 0,0.15625 0.109375,0.34375 0.375,0.34375 0.21875,0 0.53125,-0.171875 0.53125,-0.578125 0,-0.515625 -0.578125,-0.65625 -0.921875,-0.65625 -0.578125,0 -0.921875,0.53125 -1.046875,0.75 -0.25,-0.65625 -0.78125,-0.75 -1.078125,-0.75 -1.03125,0 -1.609375,1.28125 -1.609375,1.53125 0,0.109375 0.109375,0.109375 0.125,0.109375 0.078125,0 0.109375,-0.03125 0.125,-0.109375 0.34375,-1.0625 1,-1.3125 1.34375,-1.3125 0.1875,0 0.53125,0.09375 0.53125,0.671875 0,0.3125 -0.171875,0.96875 -0.53125,2.375 -0.15625,0.609375 -0.515625,1.03125 -0.953125,1.03125 -0.0625,0 -0.28125,0 -0.5,-0.125 0.25,-0.0625 0.46875,-0.265625 0.46875,-0.546875 0,-0.265625 -0.21875,-0.34375 -0.359375,-0.34375 -0.3125,0 -0.546875,0.25 -0.546875,0.578125 0,0.453125 0.484375,0.65625 0.921875,0.65625 0.671875,0 1.03125,-0.703125 1.046875,-0.75 0.125,0.359375 0.484375,0.75 1.078125,0.75 1.03125,0 1.59375,-1.28125 1.59375,-1.53125 0,-0.109375 -0.078125,-0.109375 -0.109375,-0.109375 -0.09375,0 -0.109375,0.046875 -0.140625,0.109375 -0.328125,1.078125 -1,1.3125 -1.3125,1.3125 -0.390625,0 -0.546875,-0.3125 -0.546875,-0.65625 0,-0.21875 0.046875,-0.4375 0.15625,-0.875 z m 0,0"
+                   id="path7179"
+                   style="stroke-width:0" />
+              </g>
+            </g>
+            <g
+               fill="#000000"
+               fill-opacity="1"
+               id="g4213"
+               transform="translate(-149.009,-130.359)"
+               style="stroke-width:0">
+              <g
+                 transform="translate(154.406,136.259)"
+                 id="g1459"
+                 style="stroke-width:0">
+                <path
+                   d="m 0.84375,-0.4375 c -0.015625,0.09375 -0.0625,0.265625 -0.0625,0.28125 0,0.15625 0.125,0.21875 0.234375,0.21875 0.125,0 0.234375,-0.078125 0.28125,-0.140625 0.03125,-0.0625 0.078125,-0.296875 0.125,-0.4375 0.03125,-0.125 0.109375,-0.453125 0.140625,-0.625 0.046875,-0.15625 0.09375,-0.3125 0.125,-0.46875 0.078125,-0.28125 0.09375,-0.34375 0.296875,-0.625 C 2.171875,-2.515625 2.5,-2.875 3.03125,-2.875 c 0.390625,0 0.40625,0.359375 0.40625,0.484375 0,0.421875 -0.296875,1.1875 -0.40625,1.484375 -0.078125,0.203125 -0.109375,0.265625 -0.109375,0.375 0,0.375 0.296875,0.59375 0.65625,0.59375 0.703125,0 1,-0.953125 1,-1.0625 0,-0.09375 -0.078125,-0.09375 -0.109375,-0.09375 -0.09375,0 -0.09375,0.046875 -0.125,0.125 C 4.1875,-0.40625 3.875,-0.125 3.609375,-0.125 c -0.15625,0 -0.1875,-0.09375 -0.1875,-0.25 0,-0.15625 0.046875,-0.25 0.171875,-0.5625 0.078125,-0.21875 0.359375,-0.953125 0.359375,-1.34375 0,-0.671875 -0.53125,-0.796875 -0.90625,-0.796875 -0.578125,0 -0.96875,0.359375 -1.171875,0.640625 -0.046875,-0.484375 -0.453125,-0.640625 -0.75,-0.640625 -0.296875,0 -0.453125,0.21875 -0.546875,0.375 -0.15625,0.265625 -0.25,0.65625 -0.25,0.703125 0,0.078125 0.09375,0.078125 0.125,0.078125 0.09375,0 0.09375,-0.015625 0.140625,-0.203125 0.109375,-0.40625 0.25,-0.75 0.515625,-0.75 0.1875,0 0.234375,0.15625 0.234375,0.34375 0,0.125 -0.0625,0.390625 -0.125,0.578125 -0.046875,0.1875 -0.109375,0.46875 -0.140625,0.625 z m 0,0"
+                   id="path2231"
+                   style="stroke-width:0" />
+              </g>
+            </g>
+          </g>
+          <g
+             id="g6575-9"
+             transform="matrix(0.529167,0,0,0.529167,88.847326,2.5881758)"
+             ns6:version="1.13.0"
+             ns6:texconverter="pdflatex"
+             ns6:pdfconverter="inkscape"
+             ns6:text="$x_1^\\prime$"
+             ns6:preamble="C:\Users\aliqu\AppData\Roaming\inkscape\extensions\textext\default_packages.tex"
+             ns6:scale="1.5"
+             ns6:alignment="middle center"
+             ns6:inkscapeversion="1.4.3"
+             ns6:jacobian_sqrt="0.529167"
+             style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+            <defs
+               id="defs8207"
+               style="stroke-width:0" />
+            <g
+               fill="#000000"
+               fill-opacity="1"
+               id="g6943"
+               transform="translate(-149.009,-127.258)"
+               style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+              <g
+                 transform="translate(148.712,134.765)"
+                 id="g6200"
+                 style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+                <path
+                   d="M 3.328125,-3.015625 C 3.390625,-3.265625 3.625,-4.1875 4.3125,-4.1875 c 0.046875,0 0.296875,0 0.5,0.125 C 4.53125,-4 4.34375,-3.765625 4.34375,-3.515625 c 0,0.15625 0.109375,0.34375 0.375,0.34375 0.21875,0 0.53125,-0.171875 0.53125,-0.578125 0,-0.515625 -0.578125,-0.65625 -0.921875,-0.65625 -0.578125,0 -0.921875,0.53125 -1.046875,0.75 -0.25,-0.65625 -0.78125,-0.75 -1.078125,-0.75 -1.03125,0 -1.609375,1.28125 -1.609375,1.53125 0,0.109375 0.109375,0.109375 0.125,0.109375 0.078125,0 0.109375,-0.03125 0.125,-0.109375 0.34375,-1.0625 1,-1.3125 1.34375,-1.3125 0.1875,0 0.53125,0.09375 0.53125,0.671875 0,0.3125 -0.171875,0.96875 -0.53125,2.375 -0.15625,0.609375 -0.515625,1.03125 -0.953125,1.03125 -0.0625,0 -0.28125,0 -0.5,-0.125 0.25,-0.0625 0.46875,-0.265625 0.46875,-0.546875 0,-0.265625 -0.21875,-0.34375 -0.359375,-0.34375 -0.3125,0 -0.546875,0.25 -0.546875,0.578125 0,0.453125 0.484375,0.65625 0.921875,0.65625 0.671875,0 1.03125,-0.703125 1.046875,-0.75 0.125,0.359375 0.484375,0.75 1.078125,0.75 1.03125,0 1.59375,-1.28125 1.59375,-1.53125 0,-0.109375 -0.078125,-0.109375 -0.109375,-0.109375 -0.09375,0 -0.109375,0.046875 -0.140625,0.109375 -0.328125,1.078125 -1,1.3125 -1.3125,1.3125 -0.390625,0 -0.546875,-0.3125 -0.546875,-0.65625 0,-0.21875 0.046875,-0.4375 0.15625,-0.875 z m 0,0"
+                   id="path8248"
+                   style="fill:#0000ff;fill-opacity:1;stroke-width:0" />
+              </g>
+            </g>
+            <g
+               fill="#000000"
+               fill-opacity="1"
+               id="g544"
+               transform="translate(-149.009,-127.258)"
+               style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+              <g
+                 transform="translate(154.406,131.149)"
+                 id="g5503"
+                 style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+                <path
+                   d="m 2.015625,-3.296875 c 0.0625,-0.109375 0.0625,-0.171875 0.0625,-0.21875 0,-0.21875 -0.1875,-0.375 -0.40625,-0.375 -0.265625,0 -0.34375,0.21875 -0.375,0.328125 L 0.375,-0.546875 c -0.015625,0.015625 -0.046875,0.09375 -0.046875,0.109375 0,0.078125 0.21875,0.15625 0.28125,0.15625 0.046875,0 0.046875,-0.015625 0.09375,-0.125 z m 0,0"
+                   id="path7876"
+                   style="fill:#0000ff;fill-opacity:1;stroke-width:0" />
+              </g>
+            </g>
+            <g
+               fill="#000000"
+               fill-opacity="1"
+               id="g8488"
+               transform="translate(-149.009,-127.258)"
+               style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+              <g
+                 transform="translate(154.406,137.237)"
+                 id="g5402"
+                 style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+                <path
+                   d="m 2.328125,-4.4375 c 0,-0.1875 0,-0.1875 -0.203125,-0.1875 -0.453125,0.4375 -1.078125,0.4375 -1.359375,0.4375 v 0.25 c 0.15625,0 0.625,0 1,-0.1875 v 3.546875 c 0,0.234375 0,0.328125 -0.6875,0.328125 H 0.8125 V 0 c 0.125,0 0.984375,-0.03125 1.234375,-0.03125 0.21875,0 1.09375,0.03125 1.25,0.03125 V -0.25 H 3.03125 c -0.703125,0 -0.703125,-0.09375 -0.703125,-0.328125 z m 0,0"
+                   id="path3203"
+                   style="fill:#0000ff;fill-opacity:1;stroke-width:0" />
+              </g>
+            </g>
+          </g>
+          <g
+             id="g6575-1-4"
+             transform="matrix(0.529167,0,0,0.529167,88.774326,49.252757)"
+             ns6:version="1.13.0"
+             ns6:texconverter="pdflatex"
+             ns6:pdfconverter="inkscape"
+             ns6:text="$x_n^\\prime$"
+             ns6:preamble="C:\Users\aliqu\AppData\Roaming\inkscape\extensions\textext\default_packages.tex"
+             ns6:scale="1.5"
+             ns6:alignment="middle center"
+             ns6:inkscapeversion="1.4.3"
+             ns6:jacobian_sqrt="0.529167"
+             style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+            <defs
+               id="defs8242"
+               style="stroke-width:0" />
+            <g
+               fill="#000000"
+               fill-opacity="1"
+               id="g7815"
+               transform="translate(-149.009,-127.258)"
+               style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+              <g
+                 transform="translate(148.712,134.765)"
+                 id="g2072"
+                 style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+                <path
+                   d="M 3.328125,-3.015625 C 3.390625,-3.265625 3.625,-4.1875 4.3125,-4.1875 c 0.046875,0 0.296875,0 0.5,0.125 C 4.53125,-4 4.34375,-3.765625 4.34375,-3.515625 c 0,0.15625 0.109375,0.34375 0.375,0.34375 0.21875,0 0.53125,-0.171875 0.53125,-0.578125 0,-0.515625 -0.578125,-0.65625 -0.921875,-0.65625 -0.578125,0 -0.921875,0.53125 -1.046875,0.75 -0.25,-0.65625 -0.78125,-0.75 -1.078125,-0.75 -1.03125,0 -1.609375,1.28125 -1.609375,1.53125 0,0.109375 0.109375,0.109375 0.125,0.109375 0.078125,0 0.109375,-0.03125 0.125,-0.109375 0.34375,-1.0625 1,-1.3125 1.34375,-1.3125 0.1875,0 0.53125,0.09375 0.53125,0.671875 0,0.3125 -0.171875,0.96875 -0.53125,2.375 -0.15625,0.609375 -0.515625,1.03125 -0.953125,1.03125 -0.0625,0 -0.28125,0 -0.5,-0.125 0.25,-0.0625 0.46875,-0.265625 0.46875,-0.546875 0,-0.265625 -0.21875,-0.34375 -0.359375,-0.34375 -0.3125,0 -0.546875,0.25 -0.546875,0.578125 0,0.453125 0.484375,0.65625 0.921875,0.65625 0.671875,0 1.03125,-0.703125 1.046875,-0.75 0.125,0.359375 0.484375,0.75 1.078125,0.75 1.03125,0 1.59375,-1.28125 1.59375,-1.53125 0,-0.109375 -0.078125,-0.109375 -0.109375,-0.109375 -0.09375,0 -0.109375,0.046875 -0.140625,0.109375 -0.328125,1.078125 -1,1.3125 -1.3125,1.3125 -0.390625,0 -0.546875,-0.3125 -0.546875,-0.65625 0,-0.21875 0.046875,-0.4375 0.15625,-0.875 z m 0,0"
+                   id="path7363"
+                   style="fill:#0000ff;fill-opacity:1;stroke-width:0" />
+              </g>
+            </g>
+            <g
+               fill="#000000"
+               fill-opacity="1"
+               id="g9057"
+               transform="translate(-149.009,-127.258)"
+               style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+              <g
+                 transform="translate(154.406,131.149)"
+                 id="g1635"
+                 style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+                <path
+                   d="m 2.015625,-3.296875 c 0.0625,-0.109375 0.0625,-0.171875 0.0625,-0.21875 0,-0.21875 -0.1875,-0.375 -0.40625,-0.375 -0.265625,0 -0.34375,0.21875 -0.375,0.328125 L 0.375,-0.546875 c -0.015625,0.015625 -0.046875,0.09375 -0.046875,0.109375 0,0.078125 0.21875,0.15625 0.28125,0.15625 0.046875,0 0.046875,-0.015625 0.09375,-0.125 z m 0,0"
+                   id="path8026"
+                   style="fill:#0000ff;fill-opacity:1;stroke-width:0" />
+              </g>
+            </g>
+            <g
+               fill="#000000"
+               fill-opacity="1"
+               id="g4694"
+               transform="translate(-149.009,-127.258)"
+               style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+              <g
+                 transform="translate(154.406,137.228)"
+                 id="g1981"
+                 style="fill:#0000ff;fill-opacity:1;stroke-width:0">
+                <path
+                   d="m 0.84375,-0.4375 c -0.015625,0.09375 -0.0625,0.265625 -0.0625,0.28125 0,0.15625 0.125,0.21875 0.234375,0.21875 0.125,0 0.234375,-0.078125 0.28125,-0.140625 0.03125,-0.0625 0.078125,-0.296875 0.125,-0.4375 0.03125,-0.125 0.109375,-0.453125 0.140625,-0.625 0.046875,-0.15625 0.09375,-0.3125 0.125,-0.46875 0.078125,-0.28125 0.09375,-0.34375 0.296875,-0.625 C 2.171875,-2.515625 2.5,-2.875 3.03125,-2.875 c 0.390625,0 0.40625,0.359375 0.40625,0.484375 0,0.421875 -0.296875,1.1875 -0.40625,1.484375 -0.078125,0.203125 -0.109375,0.265625 -0.109375,0.375 0,0.375 0.296875,0.59375 0.65625,0.59375 0.703125,0 1,-0.953125 1,-1.0625 0,-0.09375 -0.078125,-0.09375 -0.109375,-0.09375 -0.09375,0 -0.09375,0.046875 -0.125,0.125 C 4.1875,-0.40625 3.875,-0.125 3.609375,-0.125 c -0.15625,0 -0.1875,-0.09375 -0.1875,-0.25 0,-0.15625 0.046875,-0.25 0.171875,-0.5625 0.078125,-0.21875 0.359375,-0.953125 0.359375,-1.34375 0,-0.671875 -0.53125,-0.796875 -0.90625,-0.796875 -0.578125,0 -0.96875,0.359375 -1.171875,0.640625 -0.046875,-0.484375 -0.453125,-0.640625 -0.75,-0.640625 -0.296875,0 -0.453125,0.21875 -0.546875,0.375 -0.15625,0.265625 -0.25,0.65625 -0.25,0.703125 0,0.078125 0.09375,0.078125 0.125,0.078125 0.09375,0 0.09375,-0.015625 0.140625,-0.203125 0.109375,-0.40625 0.25,-0.75 0.515625,-0.75 0.1875,0 0.234375,0.15625 0.234375,0.34375 0,0.125 -0.0625,0.390625 -0.125,0.578125 -0.046875,0.1875 -0.109375,0.46875 -0.140625,0.625 z m 0,0"
+                   id="path621"
+                   style="fill:#0000ff;fill-opacity:1;stroke-width:0" />
+              </g>
+            </g>
+          </g>
+          <rect
+             style="opacity:0.999;fill:none;fill-opacity:1;stroke:#ff0000;stroke-width:0.529166;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+             id="rect3728"
+             width="12.000002"
+             height="5.999999"
+             x="27.525"
+             y="51.474998" />
+          <rect
+             style="opacity:0.999;fill:none;fill-opacity:1;stroke:#ff0000;stroke-width:0.529169;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+             id="rect3728-5-7"
+             width="7.6729136"
+             height="53.445831"
+             x="11.641665"
+             y="1.8520845" />
+        </g>
         <circle
-           style="opacity:0.999;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.264583;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           style="display:inline;opacity:0.999;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.264583;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
            id="path965"
            cx="42.862499"
            cy="9.5250006"
-           r="4.7625003" />
-        <circle
-           cy="4.7625003"
-           cx="71.4375"
-           id="path965-6"
-           style="opacity:0.999;fill:#ffffff;fill-opacity:1;stroke:#0000f1;stroke-width:0.264583;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-           r="4.7625003" />
+           r="4.7625003"
+           transform="translate(0,4.7625)" />
         <circle
            r="4.7625003"
            cy="-47.625"
            cx="42.862503"
            id="path965-7"
-           style="opacity:0.999;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.264583;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-           transform="scale(1,-1)" />
-        <circle
-           style="opacity:0.999;fill:#ffffff;fill-opacity:1;stroke:#0000f1;stroke-width:0.264583;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-           id="path965-6-5"
-           cx="71.4375"
-           cy="-52.387501"
-           r="4.7625003"
-           transform="scale(1,-1)" />
+           style="display:inline;opacity:0.999;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.264583;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           transform="matrix(1,0,0,-1,0,4.7625)" />
+        <path
+           style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.79375;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.79375, 2.38125;stroke-dashoffset:0;stroke-opacity:1"
+           d="M 42.862501,27.934195 V 38.740806"
+           id="path2329-5" />
+        <path
+           style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.79375;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.79375, 2.38125;stroke-dashoffset:0;stroke-opacity:1"
+           d="M 15.875001,27.934195 V 38.740806"
+           id="path2329-9" />
+        <g
+           id="g478"
+           transform="matrix(0.529166,0,0,0.529166,22.622567,4.5366133)"
+           ns6:version="1.13.0"
+           ns6:texconverter="pdflatex"
+           ns6:pdfconverter="inkscape"
+           ns6:text="$\\boldsymbol{x}\\!=\\!\\boldsymbol{x}^{(1)}$"
+           ns6:preamble="C:\Users\aliqu\AppData\Roaming\inkscape\extensions\textext\default_packages.tex"
+           ns6:scale="1.5"
+           ns6:alignment="middle center"
+           ns6:inkscapeversion="1.0"
+           ns6:jacobian_sqrt="0.529166">
+          <defs
+             id="defs9328" />
+          <g
+             fill="#000000"
+             fill-opacity="1"
+             id="g5237"
+             transform="translate(-149.087,-125.93)">
+            <g
+               transform="translate(148.712,134.765)"
+               id="g2728">
+              <path
+                 d="m 5.34375,-4 c -0.359375,0.109375 -0.53125,0.4375 -0.53125,0.6875 0,0.21875 0.15625,0.46875 0.484375,0.46875 0.359375,0 0.71875,-0.296875 0.71875,-0.78125 C 6.015625,-4.15625 5.5,-4.5 4.890625,-4.5 4.3125,-4.5 3.953125,-4.078125 3.8125,-3.890625 3.5625,-4.3125 3.015625,-4.5 2.4375,-4.5 c -1.25,0 -1.921875,1.21875 -1.921875,1.546875 0,0.140625 0.140625,0.140625 0.234375,0.140625 0.125,0 0.1875,0 0.234375,-0.125 0.28125,-0.90625 1,-1.203125 1.40625,-1.203125 0.375,0 0.5625,0.171875 0.5625,0.484375 0,0.203125 -0.140625,0.75 -0.234375,1.109375 L 2.375,-1.1875 c -0.140625,0.609375 -0.5,0.90625 -0.84375,0.90625 -0.046875,0 -0.28125,0 -0.46875,-0.140625 0.359375,-0.109375 0.53125,-0.453125 0.53125,-0.6875 0,-0.21875 -0.171875,-0.46875 -0.5,-0.46875 -0.34375,0 -0.71875,0.296875 -0.71875,0.78125 0,0.53125 0.53125,0.875 1.140625,0.875 0.5625,0 0.9375,-0.421875 1.0625,-0.609375 0.25,0.421875 0.8125,0.609375 1.375,0.609375 1.265625,0 1.9375,-1.21875 1.9375,-1.546875 0,-0.140625 -0.15625,-0.140625 -0.234375,-0.140625 -0.125,0 -0.1875,0 -0.234375,0.125 -0.28125,0.90625 -1,1.203125 -1.421875,1.203125 -0.375,0 -0.546875,-0.171875 -0.546875,-0.5 0,-0.203125 0.125,-0.734375 0.21875,-1.109375 0.0625,-0.25 0.296875,-1.1875 0.34375,-1.34375 0.15625,-0.609375 0.5,-0.90625 0.84375,-0.90625 0.0625,0 0.28125,0 0.484375,0.140625 z m 0,0"
+                 id="path2604" />
+            </g>
+          </g>
+          <g
+             fill="#000000"
+             fill-opacity="1"
+             id="g4655"
+             transform="translate(-149.087,-125.93)">
+            <g
+               transform="translate(156.383,134.765)"
+               id="g9287">
+              <path
+                 d="m 6.84375,-3.265625 c 0.15625,0 0.34375,0 0.34375,-0.1875 C 7.1875,-3.65625 7,-3.65625 6.859375,-3.65625 h -5.96875 c -0.140625,0 -0.328125,0 -0.328125,0.203125 0,0.1875 0.1875,0.1875 0.328125,0.1875 z m 0.015625,1.9375 c 0.140625,0 0.328125,0 0.328125,-0.203125 0,-0.1875 -0.1875,-0.1875 -0.34375,-0.1875 H 0.890625 c -0.140625,0 -0.328125,0 -0.328125,0.1875 0,0.203125 0.1875,0.203125 0.328125,0.203125 z m 0,0"
+                 id="path1958" />
+            </g>
+          </g>
+          <g
+             fill="#000000"
+             fill-opacity="1"
+             id="g1022"
+             transform="translate(-149.087,-125.93)">
+            <g
+               transform="translate(165.238,134.765)"
+               id="g4577">
+              <path
+                 d="m 5.34375,-4 c -0.359375,0.109375 -0.53125,0.4375 -0.53125,0.6875 0,0.21875 0.15625,0.46875 0.484375,0.46875 0.359375,0 0.71875,-0.296875 0.71875,-0.78125 C 6.015625,-4.15625 5.5,-4.5 4.890625,-4.5 4.3125,-4.5 3.953125,-4.078125 3.8125,-3.890625 3.5625,-4.3125 3.015625,-4.5 2.4375,-4.5 c -1.25,0 -1.921875,1.21875 -1.921875,1.546875 0,0.140625 0.140625,0.140625 0.234375,0.140625 0.125,0 0.1875,0 0.234375,-0.125 0.28125,-0.90625 1,-1.203125 1.40625,-1.203125 0.375,0 0.5625,0.171875 0.5625,0.484375 0,0.203125 -0.140625,0.75 -0.234375,1.109375 L 2.375,-1.1875 c -0.140625,0.609375 -0.5,0.90625 -0.84375,0.90625 -0.046875,0 -0.28125,0 -0.46875,-0.140625 0.359375,-0.109375 0.53125,-0.453125 0.53125,-0.6875 0,-0.21875 -0.171875,-0.46875 -0.5,-0.46875 -0.34375,0 -0.71875,0.296875 -0.71875,0.78125 0,0.53125 0.53125,0.875 1.140625,0.875 0.5625,0 0.9375,-0.421875 1.0625,-0.609375 0.25,0.421875 0.8125,0.609375 1.375,0.609375 1.265625,0 1.9375,-1.21875 1.9375,-1.546875 0,-0.140625 -0.15625,-0.140625 -0.234375,-0.140625 -0.125,0 -0.1875,0 -0.234375,0.125 -0.28125,0.90625 -1,1.203125 -1.421875,1.203125 -0.375,0 -0.546875,-0.171875 -0.546875,-0.5 0,-0.203125 0.125,-0.734375 0.21875,-1.109375 0.0625,-0.25 0.296875,-1.1875 0.34375,-1.34375 0.15625,-0.609375 0.5,-0.90625 0.84375,-0.90625 0.0625,0 0.28125,0 0.484375,0.140625 z m 0,0"
+                 id="path9179" />
+            </g>
+          </g>
+          <g
+             fill="#000000"
+             fill-opacity="1"
+             id="g3203"
+             transform="translate(-149.087,-125.93)">
+            <g
+               transform="translate(171.806,131.149)"
+               id="g5299">
+              <path
+                 d="M 2.46875,-5.21875 C 1.15625,-4.296875 0.796875,-2.8125 0.796875,-1.75 c 0,0.984375 0.296875,2.515625 1.671875,3.484375 0.0625,0 0.140625,0 0.140625,-0.078125 0,-0.046875 -0.015625,-0.0625 -0.0625,-0.109375 C 1.609375,0.703125 1.28125,-0.46875 1.28125,-1.734375 1.28125,-3.625 2,-4.546875 2.5625,-5.0625 2.59375,-5.09375 2.609375,-5.109375 2.609375,-5.140625 2.609375,-5.21875 2.53125,-5.21875 2.46875,-5.21875 Z m 0,0"
+                 id="path3043" />
+            </g>
+            <g
+               transform="translate(174.919,131.149)"
+               id="g3453">
+              <path
+                 d="m 2.328125,-4.4375 c 0,-0.1875 0,-0.1875 -0.203125,-0.1875 -0.453125,0.4375 -1.078125,0.4375 -1.359375,0.4375 v 0.25 c 0.15625,0 0.625,0 1,-0.1875 v 3.546875 c 0,0.234375 0,0.328125 -0.6875,0.328125 H 0.8125 V 0 c 0.125,0 0.984375,-0.03125 1.234375,-0.03125 0.21875,0 1.09375,0.03125 1.25,0.03125 V -0.25 H 3.03125 c -0.703125,0 -0.703125,-0.09375 -0.703125,-0.328125 z m 0,0"
+                 id="path88" />
+            </g>
+            <g
+               transform="translate(178.891,131.149)"
+               id="g6910">
+              <path
+                 d="m 0.625,-5.21875 c -0.046875,0 -0.125,0 -0.125,0.078125 0,0.03125 0.015625,0.046875 0.0625,0.109375 0.59375,0.546875 1.265625,1.484375 1.265625,3.28125 0,1.453125 -0.453125,2.5625 -1.203125,3.234375 -0.125,0.125 -0.125,0.125 -0.125,0.171875 0,0.03125 0.015625,0.078125 0.078125,0.078125 0.09375,0 0.75,-0.453125 1.21875,-1.328125 0.296875,-0.578125 0.5,-1.328125 0.5,-2.140625 C 2.296875,-2.71875 2,-4.25 0.625,-5.21875 Z m 0,0"
+                 id="path2974" />
+            </g>
+          </g>
+        </g>
+        <g
+           id="g2374"
+           transform="matrix(0.529167,0,0,0.529167,13.536552,7.8820305)"
+           ns6:version="1.13.0"
+           ns6:texconverter="pdflatex"
+           ns6:pdfconverter="inkscape"
+           ns6:text="$x_1$"
+           ns6:preamble="C:\Users\aliqu\AppData\Roaming\inkscape\extensions\textext\default_packages.tex"
+           ns6:scale="1.5"
+           ns6:alignment="middle center"
+           ns6:inkscapeversion="1.4.3"
+           ns6:jacobian_sqrt="0.529167">
+          <defs
+             id="defs8967" />
+          <g
+             fill="#000000"
+             fill-opacity="1"
+             id="g795"
+             transform="translate(-149.009,-130.359)">
+            <g
+               transform="translate(148.712,134.765)"
+               id="g7206">
+              <path
+                 d="M 3.328125,-3.015625 C 3.390625,-3.265625 3.625,-4.1875 4.3125,-4.1875 c 0.046875,0 0.296875,0 0.5,0.125 C 4.53125,-4 4.34375,-3.765625 4.34375,-3.515625 c 0,0.15625 0.109375,0.34375 0.375,0.34375 0.21875,0 0.53125,-0.171875 0.53125,-0.578125 0,-0.515625 -0.578125,-0.65625 -0.921875,-0.65625 -0.578125,0 -0.921875,0.53125 -1.046875,0.75 -0.25,-0.65625 -0.78125,-0.75 -1.078125,-0.75 -1.03125,0 -1.609375,1.28125 -1.609375,1.53125 0,0.109375 0.109375,0.109375 0.125,0.109375 0.078125,0 0.109375,-0.03125 0.125,-0.109375 0.34375,-1.0625 1,-1.3125 1.34375,-1.3125 0.1875,0 0.53125,0.09375 0.53125,0.671875 0,0.3125 -0.171875,0.96875 -0.53125,2.375 -0.15625,0.609375 -0.515625,1.03125 -0.953125,1.03125 -0.0625,0 -0.28125,0 -0.5,-0.125 0.25,-0.0625 0.46875,-0.265625 0.46875,-0.546875 0,-0.265625 -0.21875,-0.34375 -0.359375,-0.34375 -0.3125,0 -0.546875,0.25 -0.546875,0.578125 0,0.453125 0.484375,0.65625 0.921875,0.65625 0.671875,0 1.03125,-0.703125 1.046875,-0.75 0.125,0.359375 0.484375,0.75 1.078125,0.75 1.03125,0 1.59375,-1.28125 1.59375,-1.53125 0,-0.109375 -0.078125,-0.109375 -0.109375,-0.109375 -0.09375,0 -0.109375,0.046875 -0.140625,0.109375 -0.328125,1.078125 -1,1.3125 -1.3125,1.3125 -0.390625,0 -0.546875,-0.3125 -0.546875,-0.65625 0,-0.21875 0.046875,-0.4375 0.15625,-0.875 z m 0,0"
+                 id="path6022" />
+            </g>
+          </g>
+          <g
+             fill="#000000"
+             fill-opacity="1"
+             id="g5586"
+             transform="translate(-149.009,-130.359)">
+            <g
+               transform="translate(154.406,136.259)"
+               id="g5788">
+              <path
+                 d="m 2.328125,-4.4375 c 0,-0.1875 0,-0.1875 -0.203125,-0.1875 -0.453125,0.4375 -1.078125,0.4375 -1.359375,0.4375 v 0.25 c 0.15625,0 0.625,0 1,-0.1875 v 3.546875 c 0,0.234375 0,0.328125 -0.6875,0.328125 H 0.8125 V 0 c 0.125,0 0.984375,-0.03125 1.234375,-0.03125 0.21875,0 1.09375,0.03125 1.25,0.03125 V -0.25 H 3.03125 c -0.703125,0 -0.703125,-0.09375 -0.703125,-0.328125 z m 0,0"
+                 id="path6305" />
+            </g>
+          </g>
+        </g>
+        <g
+           id="g2374-0"
+           transform="matrix(0.529167,0,0,0.529167,13.464035,55.485008)"
+           ns6:version="1.13.0"
+           ns6:texconverter="pdflatex"
+           ns6:pdfconverter="inkscape"
+           ns6:text="$x_n$"
+           ns6:preamble="C:\Users\aliqu\AppData\Roaming\inkscape\extensions\textext\default_packages.tex"
+           ns6:scale="1.5"
+           ns6:alignment="middle center"
+           ns6:inkscapeversion="1.4.3"
+           ns6:jacobian_sqrt="0.529167">
+          <defs
+             id="defs5269" />
+          <g
+             fill="#000000"
+             fill-opacity="1"
+             id="g2909"
+             transform="translate(-149.009,-130.359)">
+            <g
+               transform="translate(148.712,134.765)"
+               id="g2543">
+              <path
+                 d="M 3.328125,-3.015625 C 3.390625,-3.265625 3.625,-4.1875 4.3125,-4.1875 c 0.046875,0 0.296875,0 0.5,0.125 C 4.53125,-4 4.34375,-3.765625 4.34375,-3.515625 c 0,0.15625 0.109375,0.34375 0.375,0.34375 0.21875,0 0.53125,-0.171875 0.53125,-0.578125 0,-0.515625 -0.578125,-0.65625 -0.921875,-0.65625 -0.578125,0 -0.921875,0.53125 -1.046875,0.75 -0.25,-0.65625 -0.78125,-0.75 -1.078125,-0.75 -1.03125,0 -1.609375,1.28125 -1.609375,1.53125 0,0.109375 0.109375,0.109375 0.125,0.109375 0.078125,0 0.109375,-0.03125 0.125,-0.109375 0.34375,-1.0625 1,-1.3125 1.34375,-1.3125 0.1875,0 0.53125,0.09375 0.53125,0.671875 0,0.3125 -0.171875,0.96875 -0.53125,2.375 -0.15625,0.609375 -0.515625,1.03125 -0.953125,1.03125 -0.0625,0 -0.28125,0 -0.5,-0.125 0.25,-0.0625 0.46875,-0.265625 0.46875,-0.546875 0,-0.265625 -0.21875,-0.34375 -0.359375,-0.34375 -0.3125,0 -0.546875,0.25 -0.546875,0.578125 0,0.453125 0.484375,0.65625 0.921875,0.65625 0.671875,0 1.03125,-0.703125 1.046875,-0.75 0.125,0.359375 0.484375,0.75 1.078125,0.75 1.03125,0 1.59375,-1.28125 1.59375,-1.53125 0,-0.109375 -0.078125,-0.109375 -0.109375,-0.109375 -0.09375,0 -0.109375,0.046875 -0.140625,0.109375 -0.328125,1.078125 -1,1.3125 -1.3125,1.3125 -0.390625,0 -0.546875,-0.3125 -0.546875,-0.65625 0,-0.21875 0.046875,-0.4375 0.15625,-0.875 z m 0,0"
+                 id="path3461" />
+            </g>
+          </g>
+          <g
+             fill="#000000"
+             fill-opacity="1"
+             id="g3630"
+             transform="translate(-149.009,-130.359)">
+            <g
+               transform="translate(154.406,136.259)"
+               id="g4613">
+              <path
+                 d="m 0.84375,-0.4375 c -0.015625,0.09375 -0.0625,0.265625 -0.0625,0.28125 0,0.15625 0.125,0.21875 0.234375,0.21875 0.125,0 0.234375,-0.078125 0.28125,-0.140625 0.03125,-0.0625 0.078125,-0.296875 0.125,-0.4375 0.03125,-0.125 0.109375,-0.453125 0.140625,-0.625 0.046875,-0.15625 0.09375,-0.3125 0.125,-0.46875 0.078125,-0.28125 0.09375,-0.34375 0.296875,-0.625 C 2.171875,-2.515625 2.5,-2.875 3.03125,-2.875 c 0.390625,0 0.40625,0.359375 0.40625,0.484375 0,0.421875 -0.296875,1.1875 -0.40625,1.484375 -0.078125,0.203125 -0.109375,0.265625 -0.109375,0.375 0,0.375 0.296875,0.59375 0.65625,0.59375 0.703125,0 1,-0.953125 1,-1.0625 0,-0.09375 -0.078125,-0.09375 -0.109375,-0.09375 -0.09375,0 -0.09375,0.046875 -0.125,0.125 C 4.1875,-0.40625 3.875,-0.125 3.609375,-0.125 c -0.15625,0 -0.1875,-0.09375 -0.1875,-0.25 0,-0.15625 0.046875,-0.25 0.171875,-0.5625 0.078125,-0.21875 0.359375,-0.953125 0.359375,-1.34375 0,-0.671875 -0.53125,-0.796875 -0.90625,-0.796875 -0.578125,0 -0.96875,0.359375 -1.171875,0.640625 -0.046875,-0.484375 -0.453125,-0.640625 -0.75,-0.640625 -0.296875,0 -0.453125,0.21875 -0.546875,0.375 -0.15625,0.265625 -0.25,0.65625 -0.25,0.703125 0,0.078125 0.09375,0.078125 0.125,0.078125 0.09375,0 0.09375,-0.015625 0.140625,-0.203125 0.109375,-0.40625 0.25,-0.75 0.515625,-0.75 0.1875,0 0.234375,0.15625 0.234375,0.34375 0,0.125 -0.0625,0.390625 -0.125,0.578125 -0.046875,0.1875 -0.109375,0.46875 -0.140625,0.625 z m 0,0"
+                 id="path8764" />
+            </g>
+          </g>
+        </g>
+        <g
+           id="g2399"
+           transform="matrix(0.529167,0,0,0.529167,28.129853,56.883157)"
+           ns6:version="1.13.0"
+           ns6:texconverter="pdflatex"
+           ns6:pdfconverter="inkscape"
+           ns6:text="$W^{(1)}$"
+           ns6:preamble="C:\Users\aliqu\AppData\Roaming\inkscape\extensions\textext\default_packages.tex"
+           ns6:scale="1.5"
+           ns6:alignment="middle center"
+           ns6:inkscapeversion="1.4.3"
+           ns6:jacobian_sqrt="0.529167">
+          <defs
+             id="defs8226" />
+          <g
+             fill="#000000"
+             fill-opacity="1"
+             id="g582"
+             transform="translate(-149.259,-125.93)">
+            <g
+               transform="translate(148.712,134.765)"
+               id="g6108">
+              <path
+                 d="m 9.140625,-5.65625 c 0.25,-0.4375 0.484375,-0.796875 1.125,-0.84375 0.07813,-0.015625 0.1875,-0.015625 0.1875,-0.203125 0,-0.03125 -0.04687,-0.109375 -0.125,-0.109375 -0.234375,0 -0.515625,0.03125 -0.765625,0.03125 -0.34375,0 -0.703125,-0.03125 -1.046875,-0.03125 -0.046875,0 -0.1875,0 -0.1875,0.1875 0,0.109375 0.09375,0.125 0.15625,0.125 0.234375,0.015625 0.59375,0.09375 0.59375,0.390625 0,0.109375 -0.0625,0.1875 -0.140625,0.328125 L 6.25,-1.09375 5.875,-6.03125 c 0,-0.203125 -0.015625,-0.453125 0.703125,-0.46875 0.171875,0 0.265625,0 0.265625,-0.203125 0,-0.09375 -0.109375,-0.109375 -0.140625,-0.109375 -0.40625,0 -0.828125,0.03125 -1.21875,0.03125 -0.234375,0 -0.8125,-0.03125 -1.046875,-0.03125 -0.0625,0 -0.1875,0 -0.1875,0.203125 C 4.25,-6.5 4.34375,-6.5 4.484375,-6.5 4.921875,-6.5 5,-6.4375 5.015625,-6.25 l 0.0625,0.765625 -2.53125,4.390625 -0.375,-5.046875 c 0,-0.125 0,-0.34375 0.765625,-0.359375 0.09375,0 0.203125,0 0.203125,-0.203125 C 3.140625,-6.8125 3.015625,-6.8125 3,-6.8125 c -0.390625,0 -0.8125,0.03125 -1.21875,0.03125 -0.359375,0 -0.71875,-0.03125 -1.046875,-0.03125 -0.0625,0 -0.1875,0 -0.1875,0.1875 0,0.125 0.09375,0.125 0.25,0.125 0.5,0 0.515625,0.09375 0.53125,0.375 l 0.453125,6.078125 c 0,0.1875 0.015625,0.265625 0.15625,0.265625 0.109375,0 0.140625,-0.0625 0.234375,-0.203125 l 2.9375,-5.09375 0.359375,5.03125 C 5.5,0.171875 5.515625,0.21875 5.625,0.21875 c 0.140625,0 0.203125,-0.09375 0.25,-0.1875 z m 0,0"
+                 id="path9886" />
+            </g>
+          </g>
+          <g
+             fill="#000000"
+             fill-opacity="1"
+             id="g5691"
+             transform="translate(-149.259,-125.93)">
+            <g
+               transform="translate(159.505,131.149)"
+               id="g8912">
+              <path
+                 d="M 2.46875,-5.21875 C 1.15625,-4.296875 0.796875,-2.8125 0.796875,-1.75 c 0,0.984375 0.296875,2.515625 1.671875,3.484375 0.0625,0 0.140625,0 0.140625,-0.078125 0,-0.046875 -0.015625,-0.0625 -0.0625,-0.109375 C 1.609375,0.703125 1.28125,-0.46875 1.28125,-1.734375 1.28125,-3.625 2,-4.546875 2.5625,-5.0625 2.59375,-5.09375 2.609375,-5.109375 2.609375,-5.140625 2.609375,-5.21875 2.53125,-5.21875 2.46875,-5.21875 Z m 0,0"
+                 id="path2130" />
+            </g>
+            <g
+               transform="translate(162.618,131.149)"
+               id="g8312">
+              <path
+                 d="m 2.328125,-4.4375 c 0,-0.1875 0,-0.1875 -0.203125,-0.1875 -0.453125,0.4375 -1.078125,0.4375 -1.359375,0.4375 v 0.25 c 0.15625,0 0.625,0 1,-0.1875 v 3.546875 c 0,0.234375 0,0.328125 -0.6875,0.328125 H 0.8125 V 0 c 0.125,0 0.984375,-0.03125 1.234375,-0.03125 0.21875,0 1.09375,0.03125 1.25,0.03125 V -0.25 H 3.03125 c -0.703125,0 -0.703125,-0.09375 -0.703125,-0.328125 z m 0,0"
+                 id="path6667" />
+            </g>
+            <g
+               transform="translate(166.59,131.149)"
+               id="g7166">
+              <path
+                 d="m 0.625,-5.21875 c -0.046875,0 -0.125,0 -0.125,0.078125 0,0.03125 0.015625,0.046875 0.0625,0.109375 0.59375,0.546875 1.265625,1.484375 1.265625,3.28125 0,1.453125 -0.453125,2.5625 -1.203125,3.234375 -0.125,0.125 -0.125,0.125 -0.125,0.171875 0,0.03125 0.015625,0.078125 0.078125,0.078125 0.09375,0 0.75,-0.453125 1.21875,-1.328125 0.296875,-0.578125 0.5,-1.328125 0.5,-2.140625 C 2.296875,-2.71875 2,-4.25 0.625,-5.21875 Z m 0,0"
+                 id="path2167" />
+            </g>
+          </g>
+        </g>
       </g>
-      <path
-         style="fill:none;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.79375;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.79375, 2.38125;stroke-dashoffset:0;stroke-opacity:1"
-         d="M 71.437503,27.934195 V 38.740806"
-         id="path2329-1" />
-      <path
-         style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.79375;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.79375, 2.38125;stroke-dashoffset:0;stroke-opacity:1"
-         d="M 42.862502,27.934195 V 38.740806"
-         id="path2329-5" />
-      <path
-         style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.79375;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.79375, 2.38125;stroke-dashoffset:0;stroke-opacity:1"
-         d="M 15.875002,27.934195 V 38.740806"
-         id="path2329-9" />
-      <text
-         id="text2360"
-         y="10.122347"
-         x="15.926004"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.9389px;line-height:125%;font-family:'Cambria Math';-inkscape-font-specification:'Cambria Math';text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-         xml:space="preserve"><tspan
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Cambria Math';-inkscape-font-specification:'Cambria Math';fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583px"
-           y="10.122347"
-           x="15.926004"
-           id="tspan2358"
-           sodipodi:role="line">𝑥<tspan
-   id="tspan2364"
-   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:65%;font-family:'Cambria Math';-inkscape-font-specification:'Cambria Math';baseline-shift:sub">1</tspan></tspan></text>
-      <text
-         xml:space="preserve"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.9389px;line-height:125%;font-family:'Cambria Math';-inkscape-font-specification:'Cambria Math';text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-         x="16.085892"
-         y="57.729321"
-         id="text2360-9"><tspan
-           sodipodi:role="line"
-           id="tspan2358-1"
-           x="16.085892"
-           y="57.729321"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Cambria Math';-inkscape-font-specification:'Cambria Math';fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583px">𝑥<tspan
-   id="tspan2390"
-   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:65%;font-family:'Cambria Math';-inkscape-font-specification:'Cambria Math';baseline-shift:sub">𝑛</tspan></tspan></text>
-      <path
-         sodipodi:nodetypes="cc"
-         style="fill:none;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow2Mend-1-2)"
-         d="m 76.193575,9.2776729 h 9.525"
-         id="path1034-1-0-7" />
-      <path
-         id="path1034-1-0-7-9"
-         d="m 76.195108,57.365838 h 9.525"
-         style="fill:none;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.396875;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow2Mend-1-2-4)"
-         sodipodi:nodetypes="cc" />
       <text
          xml:space="preserve"
          style="font-size:4.23333px;line-height:100%;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
@@ -464,160 +1223,6 @@
            y="71.4375"
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333px;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583px"
            id="tspan4036-5-6-1">図2(b) 第1層の学習</tspan></text>
-      <text
-         xml:space="preserve"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.9389px;line-height:100%;font-family:'Cambria Math';-inkscape-font-specification:'Cambria Math';text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:#0000ff;fill-opacity:1;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-         x="59.531181"
-         y="61.912502"
-         id="text4008-7"><tspan
-           sodipodi:role="line"
-           x="59.531181"
-           y="61.912502"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Cambria Math';-inkscape-font-specification:'Cambria Math';fill:#0000ff;fill-opacity:1;stroke:none;stroke-width:0.264583px"
-           id="tspan4036-9">𝑊<tspan
-   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.2103px;font-family:'Cambria Math';-inkscape-font-specification:'Cambria Math';baseline-shift:super;fill:#0000ff;fill-opacity:1;stroke-width:0.264583px"
-   id="tspan4010-0"
-   dx="0.37535632">(1)T</tspan></tspan></text>
-      <rect
-         style="opacity:0.999;fill:none;fill-opacity:1;stroke:#ff0000;stroke-width:0.529166;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
-         id="rect3728"
-         width="9.5250006"
-         height="5.5562496"
-         x="28.574999"
-         y="57.149998" />
-      <text
-         id="text4008-6-4"
-         y="-0.74420559"
-         x="70.908333"
-         style="font-size:4.23333px;line-height:100%;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-         xml:space="preserve"><tspan
-           id="tspan4036-5-7"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333px;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#0000ff;fill-opacity:1;stroke:none;stroke-width:0.264583px"
-           y="-0.74420559"
-           x="70.908333"
-           sodipodi:role="line">（仮の）</tspan><tspan
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333px;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#0000ff;fill-opacity:1;stroke:none;stroke-width:0.264583px"
-           y="3.9108036"
-           x="70.908333"
-           sodipodi:role="line"
-           id="tspan3748">出力層</tspan></text>
-      <text
-         xml:space="preserve"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.9389px;line-height:125%;font-family:'Cambria Math';-inkscape-font-specification:'Cambria Math';text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-         x="109.58849"
-         y="11.063175"
-         id="text2360-2"><tspan
-           sodipodi:role="line"
-           id="tspan2358-5"
-           x="109.58849"
-           y="11.063175"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Cambria Math';-inkscape-font-specification:'Cambria Math';fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583px">𝑥<tspan
-   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.2103px;font-family:'Cambria Math';-inkscape-font-specification:'Cambria Math';baseline-shift:sub;stroke-width:0.264583px"
-   id="tspan2364-9">1</tspan></tspan></text>
-      <text
-         id="text2360-9-5"
-         y="57.729321"
-         x="109.74838"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.9389px;line-height:125%;font-family:'Cambria Math';-inkscape-font-specification:'Cambria Math';text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-         xml:space="preserve"><tspan
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Cambria Math';-inkscape-font-specification:'Cambria Math';fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583px"
-           y="57.729321"
-           x="109.74838"
-           id="tspan2358-1-79"
-           sodipodi:role="line">𝑥<tspan
-   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.2103px;font-family:'Cambria Math';-inkscape-font-specification:'Cambria Math';baseline-shift:sub;stroke-width:0.264583px"
-   id="tspan2390-4">𝑛</tspan></tspan></text>
-      <path
-         sodipodi:nodetypes="cc"
-         style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.396875;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#marker2500);marker-end:url(#marker1569-9-1)"
-         d="M 96.680204,9.5249999 H 103.3448"
-         id="path1453-3-92" />
-      <path
-         id="path1453-3-92-7"
-         d="M 96.680204,57.150002 H 103.3448"
-         style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.396875;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#marker2500-4);marker-end:url(#marker1569-9-1-6)"
-         sodipodi:nodetypes="cc" />
-      <rect
-         style="opacity:0.999;fill:none;fill-opacity:1;stroke:#0000ff;stroke-width:0.529166;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
-         id="rect3728-5-78"
-         width="9.5249996"
-         height="53.445831"
-         x="85.724998"
-         y="6.614583" />
-      <text
-         xml:space="preserve"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.9389px;line-height:125%;font-family:'Cambria Math';-inkscape-font-specification:'Cambria Math';text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:#0000ff;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-         x="90.40979"
-         y="11.195467"
-         id="text4008-9-8-4-1-9"><tspan
-           id="tspan4093-8-0"
-           sodipodi:role="line"
-           x="90.40979"
-           y="11.195467"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Cambria Math';-inkscape-font-specification:'Cambria Math';text-align:center;text-anchor:middle;fill:#0000ff;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-opacity:1">𝑥<tspan
-   id="tspan1111"
-   style="font-size:65%;baseline-shift:sub">1</tspan>´</tspan></text>
-      <rect
-         style="opacity:0.999;fill:none;fill-opacity:1;stroke:#ff0000;stroke-width:0.529169;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
-         id="rect3728-5-7"
-         width="7.6729136"
-         height="53.445831"
-         x="11.641664"
-         y="6.6145849" />
-      <path
-         id="path2329-9-6"
-         d="M 109.53749,27.934195 V 38.740806"
-         style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.79375;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.79375, 2.38125;stroke-dashoffset:0;stroke-opacity:1" />
-      <rect
-         y="6.614584"
-         x="105.70104"
-         height="53.445831"
-         width="7.672914"
-         id="rect3728-5-7-7"
-         style="opacity:0.999;fill:none;fill-opacity:1;stroke:#ff0000;stroke-width:0.529169;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
-      <text
-         id="text4008-9-8-4-1-9-1"
-         y="58.291302"
-         x="90.40979"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.9389px;line-height:125%;font-family:'Cambria Math';-inkscape-font-specification:'Cambria Math';text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:#0000ff;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-         xml:space="preserve"><tspan
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Cambria Math';-inkscape-font-specification:'Cambria Math';text-align:center;text-anchor:middle;fill:#0000ff;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-opacity:1"
-           y="58.291302"
-           x="90.40979"
-           sodipodi:role="line"
-           id="tspan4093-8-0-4">𝑥<tspan
-   id="tspan1113"
-   style="font-size:65%;baseline-shift:sub">𝑛</tspan>´</tspan></text>
-      <path
-         id="path2329-1-4"
-         d="M 90.487504,27.934195 V 38.740806"
-         style="fill:none;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.79375;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.79375, 2.38125;stroke-dashoffset:0;stroke-opacity:1" />
-      <path
-         style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.79375;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.79375, 2.38125;stroke-dashoffset:0;stroke-opacity:1"
-         d="M 100.01249,27.934195 V 38.740806"
-         id="path2329-9-6-9" />
     </g>
-    <text
-       id="text4008-9"
-       y="38.100002"
-       x="28.575001"
-       style="font-size:4.9389px;line-height:125%;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:cmmib10;-inkscape-font-specification:cmmib10;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583px"
-         y="38.100002"
-         x="28.575001"
-         id="tspan4006-4"
-         sodipodi:role="line" /></text>
-    <text
-       xml:space="preserve"
-       style="font-size:4.9389px;line-height:125%;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       x="219.07501"
-       y="42.862499"
-       id="text4918"><tspan
-         sodipodi:role="line"
-         id="tspan4916"
-         x="219.07501"
-         y="42.862499"
-         style="stroke-width:0.264583px" /></text>
   </g>
 </svg>
