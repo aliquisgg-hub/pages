@@ -1,6 +1,6 @@
 ---
 title: One Day College 2024
-last_modified: 2024-08-29 17:32:30 +09:00
+last_modified: 2026-12-14 20:53:16 +09:00
 
 html:
   embed_local_images: false
@@ -17,6 +17,7 @@ export_on_save:
 <div style="text-align: right;">
 
 2024年9月14日  
+2026年12月14日 修正  
 雲雀丘学園高等学校  
 One Day College 2024 資料
 </div>
@@ -26,9 +27,9 @@ One Day College 2024 資料
 <!-- ## (工事中) -->
 
 -  講義スライド  
-   [https://wwws.kobe-c.ac.jp/~miura/stock/ODC24/slide.html](slide.html)
+   [https://aliquisgg-hub.github.io/pages/ODC24/slide.html](slide.html)
 -  配布資料 (講義スライドをPDF化したもの)  
-   [https://wwws.kobe-c.ac.jp/~miura/stock/ODC24/resume.pdf](resume.pdf)
+   [https://aliquisgg-hub.github.io/pages/ODC24/resume.pdf](resume.pdf)
 -  講義で使用したプログラム
    (Google Colaboratory のページ．Googleアカウントでログインしていれば，ページ上で実行が可能)  
    https://colab.research.google.com/drive/1GyPVCdSYH5oUlt58ewpYQDj2kCvNYHLO?usp=sharing

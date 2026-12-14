@@ -1,6 +1,6 @@
 ---
 title: 数理・データサイエンス・AI入門 ～教師あり学習～
-last_modified: 2026-12-14 20:48:42 +09:00
+last_modified: 2026-12-14 20:51:08 +09:00
 
 marp: true
 theme: gaia
@@ -301,12 +301,12 @@ ___
 ___
 #### <img src="ODC24.png" style="float:right;">今日の講義資料： <span class="normal">(リンクは修正済み)</span>
 -  今日の資料は以下のURLからアクセスできます  
-   [https://wwws.kobe-c.ac.jp/~miura/stock/ODC24/](https://wwws.kobe-c.ac.jp/~miura/stock/ODC24/)  
+   [https://aliquisgg-hub.github.io/pages/ODC24/](https://aliquisgg-hub.github.io/pages/ODC24/)  
    $\\[3ex]$
    -  このスライド  
-      [https://wwws.kobe-c.ac.jp/~miura/stock/ODC24/slide.html](https://wwws.kobe-c.ac.jp/~miura/stock/ODC24/slide.html)
+      [https://aliquisgg-hub.github.io/pages/ODC24/slide.html](https://aliquisgg-hub.github.io/pages/ODC24/slide.html)
    -  配布資料 (このスライドをPDF化したもの)  
-      [https://wwws.kobe-c.ac.jp/~miura/stock/ODC24/resume.pdf](https://wwws.kobe-c.ac.jp/~miura/stock/ODC24/resume.pdf)
+      [https://aliquisgg-hub.github.io/pages/ODC24/resume.pdf](https://aliquisgg-hub.github.io/pages/ODC24/resume.pdf)
    -  神戸女学院大学データサイエンスプログラムのページ  
       [https://www.kobe-c.ac.jp/learning/liberalarts/datescienceprogram/](https://www.kobe-c.ac.jp/learning/liberalarts/datescienceprogram/)
 <!--

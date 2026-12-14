@@ -1,6 +1,6 @@
 ---
 title: Root of aliquisgg-hub
-last_modified: 2026-11-21 20:33:42 +09:00
+last_modified: 2026-12-14 21:09:16 +09:00
 export_on_save:
    html: true
 ---
@@ -12,6 +12,12 @@ export_on_save:
 -   [MLog](https://aliquisgg-hub.github.io/pages/MLog/Mlog.html)
 -   [Ape - doc](https://aliquisgg-hub.github.io/pages/ape/apedoc.html)
     -   [Ape & Banana](https://aliquisgg-hub.github.io/pages/ape/ape.html)
+-   プロダクションシステム
+    -   [後向き推論の例 － 旅行案内](https://aliquisgg-hub.github.io/pages/prod/prod2b.html)
+-   ハノイの塔
+    -   [ハノイの塔 (n=3)](https://aliquisgg-hub.github.io/pages/hanoi/hanoi_3.html)
+    -   [ハノイの塔 (n=4)](https://aliquisgg-hub.github.io/pages/hanoi/hanoi_4.html)
+-   [ODC24 - 雲雀丘学園高等学校 One Day College 2024 資料](https://aliquisgg-hub.github.io/pages/ODC24/)
 -   [Sc106](https://aliquisgg-hub.github.io/pages/Sc106/)
 -   [Sc285](https://aliquisgg-hub.github.io/pages/Sc285/)
 -   [Sc288](https://aliquisgg-hub.github.io/pages/Sc288/)
