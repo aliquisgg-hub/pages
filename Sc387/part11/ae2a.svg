@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <svg
    width="522"
-   height="270"
-   viewBox="0 0 138.1125 71.437504"
+   height="243"
+   viewBox="0 0 138.1125 64.293754"
    version="1.1"
    id="svg8"
-   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   inkscape:version="1.4 (e7c3feb100, 2024-10-09)"
    sodipodi:docname="ae2a.svg"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
@@ -14,12 +14,12 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:dc="http://purl.org/dc/elements/1.1/"
-   xmlns:ns6="http://www.iki.fi/pav/software/textext/">
+   xmlns:ns1="http://www.iki.fi/pav/software/textext/">
   <sodipodi:namedview
      inkscape:window-maximized="1"
-     inkscape:window-y="-8"
-     inkscape:window-x="-8"
-     inkscape:window-height="1009"
+     inkscape:window-y="64"
+     inkscape:window-x="0"
+     inkscape:window-height="1072"
      inkscape:window-width="1920"
      inkscape:object-paths="true"
      inkscape:snap-grids="true"
@@ -37,10 +37,10 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="2.2203065"
-     inkscape:cx="218.6635"
+     inkscape:cx="218.43831"
      inkscape:cy="113.72304"
      inkscape:document-units="px"
-     inkscape:current-layer="g1212"
+     inkscape:current-layer="layer1"
      inkscape:document-rotation="0"
      showgrid="true"
      units="px"
@@ -53,9 +53,10 @@
        id="grid10"
        originx="0"
        originy="0"
-       spacingy="1"
-       spacingx="1"
-       units="px" />
+       spacingy="0.79375003"
+       spacingx="0.79375007"
+       units="px"
+       empspacing="6" />
   </sodipodi:namedview>
   <defs
      id="defs2">
@@ -272,7 +273,7 @@
      inkscape:groupmode="layer"
      id="layer1">
     <g
-       transform="translate(-9.525, 4.7625)"
+       transform="translate(-9.525,1.5875)"
        id="g3098">
       <g
          id="g1212">
@@ -439,15 +440,15 @@
         <g
            id="g478"
            transform="matrix(0.529166,0,0,0.529166,22.622567,4.5366133)"
-           ns6:version="1.13.0"
-           ns6:texconverter="pdflatex"
-           ns6:pdfconverter="inkscape"
-           ns6:text="$\\boldsymbol{x}\\!=\\!\\boldsymbol{x}^{(1)}$"
-           ns6:preamble="C:\Users\aliqu\AppData\Roaming\inkscape\extensions\textext\default_packages.tex"
-           ns6:scale="1.5"
-           ns6:alignment="middle center"
-           ns6:inkscapeversion="1.0"
-           ns6:jacobian_sqrt="0.529166">
+           ns1:version="1.13.0"
+           ns1:texconverter="pdflatex"
+           ns1:pdfconverter="inkscape"
+           ns1:text="$\\boldsymbol{x}\\!=\\!\\boldsymbol{x}^{(1)}$"
+           ns1:preamble="C:\Users\aliqu\AppData\Roaming\inkscape\extensions\textext\default_packages.tex"
+           ns1:scale="1.5"
+           ns1:alignment="middle center"
+           ns1:inkscapeversion="1.0"
+           ns1:jacobian_sqrt="0.529166">
           <defs
              id="defs9328" />
           <g
@@ -520,15 +521,15 @@
         <g
            id="g478-9"
            transform="matrix(0.529166,0,0,0.529166,48.536934,8.7699533)"
-           ns6:version="1.13.0"
-           ns6:texconverter="pdflatex"
-           ns6:pdfconverter="inkscape"
-           ns6:text="$\\boldsymbol{z}^{(1)}\\!=\\!\\boldsymbol{x}^{(2)}$"
-           ns6:preamble="C:\Users\aliqu\AppData\Roaming\inkscape\extensions\textext\default_packages.tex"
-           ns6:scale="1.5"
-           ns6:alignment="middle center"
-           ns6:inkscapeversion="1.0"
-           ns6:jacobian_sqrt="0.529166">
+           ns1:version="1.13.0"
+           ns1:texconverter="pdflatex"
+           ns1:pdfconverter="inkscape"
+           ns1:text="$\\boldsymbol{z}^{(1)}\\!=\\!\\boldsymbol{x}^{(2)}$"
+           ns1:preamble="C:\Users\aliqu\AppData\Roaming\inkscape\extensions\textext\default_packages.tex"
+           ns1:scale="1.5"
+           ns1:alignment="middle center"
+           ns1:inkscapeversion="1.0"
+           ns1:jacobian_sqrt="0.529166">
           <defs
              id="defs1170" />
           <g
@@ -628,15 +629,15 @@
         <g
            id="g478-9-7"
            transform="matrix(0.529166,0,0,0.529166,104.37,15.629834)"
-           ns6:version="1.13.0"
-           ns6:texconverter="pdflatex"
-           ns6:pdfconverter="inkscape"
-           ns6:text="$\\boldsymbol{z}^{(3)}\\!=\\!\\boldsymbol{z}$"
-           ns6:preamble="C:\Users\aliqu\AppData\Roaming\inkscape\extensions\textext\default_packages.tex"
-           ns6:scale="1.5"
-           ns6:alignment="middle center"
-           ns6:inkscapeversion="1.0"
-           ns6:jacobian_sqrt="0.529166">
+           ns1:version="1.13.0"
+           ns1:texconverter="pdflatex"
+           ns1:pdfconverter="inkscape"
+           ns1:text="$\\boldsymbol{z}^{(3)}\\!=\\!\\boldsymbol{z}$"
+           ns1:preamble="C:\Users\aliqu\AppData\Roaming\inkscape\extensions\textext\default_packages.tex"
+           ns1:scale="1.5"
+           ns1:alignment="middle center"
+           ns1:inkscapeversion="1.0"
+           ns1:jacobian_sqrt="0.529166">
           <defs
              id="defs8159" />
           <g
@@ -709,15 +710,15 @@
         <g
            id="g478-9-9"
            transform="matrix(0.529166,0,0,0.529166,77.111834,13.532533)"
-           ns6:version="1.13.0"
-           ns6:texconverter="pdflatex"
-           ns6:pdfconverter="inkscape"
-           ns6:text="$\\boldsymbol{z}^{(2)}\\!=\\!\\boldsymbol{x}^{(3)}$"
-           ns6:preamble="C:\Users\aliqu\AppData\Roaming\inkscape\extensions\textext\default_packages.tex"
-           ns6:scale="1.5"
-           ns6:alignment="middle center"
-           ns6:inkscapeversion="1.0"
-           ns6:jacobian_sqrt="0.529166">
+           ns1:version="1.13.0"
+           ns1:texconverter="pdflatex"
+           ns1:pdfconverter="inkscape"
+           ns1:text="$\\boldsymbol{z}^{(2)}\\!=\\!\\boldsymbol{x}^{(3)}$"
+           ns1:preamble="C:\Users\aliqu\AppData\Roaming\inkscape\extensions\textext\default_packages.tex"
+           ns1:scale="1.5"
+           ns1:alignment="middle center"
+           ns1:inkscapeversion="1.0"
+           ns1:jacobian_sqrt="0.529166">
           <defs
              id="defs6572" />
           <g
@@ -817,15 +818,15 @@
         <g
            id="g490"
            transform="matrix(0.529166,0,0,0.529166,118.35481,22.190032)"
-           ns6:version="1.13.0"
-           ns6:texconverter="pdflatex"
-           ns6:pdfconverter="inkscape"
-           ns6:text="$z_1$"
-           ns6:preamble="C:\Users\aliqu\AppData\Roaming\inkscape\extensions\textext\default_packages.tex"
-           ns6:scale="1.5"
-           ns6:alignment="middle center"
-           ns6:inkscapeversion="1.0"
-           ns6:jacobian_sqrt="0.529166">
+           ns1:version="1.13.0"
+           ns1:texconverter="pdflatex"
+           ns1:pdfconverter="inkscape"
+           ns1:text="$z_1$"
+           ns1:preamble="C:\Users\aliqu\AppData\Roaming\inkscape\extensions\textext\default_packages.tex"
+           ns1:scale="1.5"
+           ns1:alignment="middle center"
+           ns1:inkscapeversion="1.0"
+           ns1:jacobian_sqrt="0.529166">
           <defs
              id="defs6247" />
           <g
@@ -858,15 +859,15 @@
         <g
            id="g490-2"
            transform="matrix(0.529166,0,0,0.529166,118.35481,41.218011)"
-           ns6:version="1.13.0"
-           ns6:texconverter="pdflatex"
-           ns6:pdfconverter="inkscape"
-           ns6:text="$z_m$"
-           ns6:preamble="C:\Users\aliqu\AppData\Roaming\inkscape\extensions\textext\default_packages.tex"
-           ns6:scale="1.5"
-           ns6:alignment="middle center"
-           ns6:inkscapeversion="1.0"
-           ns6:jacobian_sqrt="0.529166">
+           ns1:version="1.13.0"
+           ns1:texconverter="pdflatex"
+           ns1:pdfconverter="inkscape"
+           ns1:text="$z_m$"
+           ns1:preamble="C:\Users\aliqu\AppData\Roaming\inkscape\extensions\textext\default_packages.tex"
+           ns1:scale="1.5"
+           ns1:alignment="middle center"
+           ns1:inkscapeversion="1.0"
+           ns1:jacobian_sqrt="0.529166">
           <defs
              id="defs9048" />
           <g
@@ -899,15 +900,15 @@
         <g
            id="g2374"
            transform="matrix(0.529167,0,0,0.529167,13.536552,7.8820305)"
-           ns6:version="1.13.0"
-           ns6:texconverter="pdflatex"
-           ns6:pdfconverter="inkscape"
-           ns6:text="$x_1$"
-           ns6:preamble="C:\Users\aliqu\AppData\Roaming\inkscape\extensions\textext\default_packages.tex"
-           ns6:scale="1.5"
-           ns6:alignment="middle center"
-           ns6:inkscapeversion="1.4.3"
-           ns6:jacobian_sqrt="0.529167">
+           ns1:version="1.13.0"
+           ns1:texconverter="pdflatex"
+           ns1:pdfconverter="inkscape"
+           ns1:text="$x_1$"
+           ns1:preamble="C:\Users\aliqu\AppData\Roaming\inkscape\extensions\textext\default_packages.tex"
+           ns1:scale="1.5"
+           ns1:alignment="middle center"
+           ns1:inkscapeversion="1.4.3"
+           ns1:jacobian_sqrt="0.529167">
           <defs
              id="defs8967" />
           <g
@@ -940,15 +941,15 @@
         <g
            id="g2374-0"
            transform="matrix(0.529167,0,0,0.529167,13.464035,55.485008)"
-           ns6:version="1.13.0"
-           ns6:texconverter="pdflatex"
-           ns6:pdfconverter="inkscape"
-           ns6:text="$x_n$"
-           ns6:preamble="C:\Users\aliqu\AppData\Roaming\inkscape\extensions\textext\default_packages.tex"
-           ns6:scale="1.5"
-           ns6:alignment="middle center"
-           ns6:inkscapeversion="1.4.3"
-           ns6:jacobian_sqrt="0.529167">
+           ns1:version="1.13.0"
+           ns1:texconverter="pdflatex"
+           ns1:pdfconverter="inkscape"
+           ns1:text="$x_n$"
+           ns1:preamble="C:\Users\aliqu\AppData\Roaming\inkscape\extensions\textext\default_packages.tex"
+           ns1:scale="1.5"
+           ns1:alignment="middle center"
+           ns1:inkscapeversion="1.4.3"
+           ns1:jacobian_sqrt="0.529167">
           <defs
              id="defs5269" />
           <g
@@ -981,15 +982,15 @@
         <g
            id="g2399"
            transform="matrix(0.529167,0,0,0.529167,28.129853,56.883157)"
-           ns6:version="1.13.0"
-           ns6:texconverter="pdflatex"
-           ns6:pdfconverter="inkscape"
-           ns6:text="$W^{(1)}$"
-           ns6:preamble="C:\Users\aliqu\AppData\Roaming\inkscape\extensions\textext\default_packages.tex"
-           ns6:scale="1.5"
-           ns6:alignment="middle center"
-           ns6:inkscapeversion="1.4.3"
-           ns6:jacobian_sqrt="0.529167">
+           ns1:version="1.13.0"
+           ns1:texconverter="pdflatex"
+           ns1:pdfconverter="inkscape"
+           ns1:text="$W^{(1)}$"
+           ns1:preamble="C:\Users\aliqu\AppData\Roaming\inkscape\extensions\textext\default_packages.tex"
+           ns1:scale="1.5"
+           ns1:alignment="middle center"
+           ns1:inkscapeversion="1.4.3"
+           ns1:jacobian_sqrt="0.529167">
           <defs
              id="defs8226" />
           <g
@@ -1036,15 +1037,15 @@
         <g
            id="g2399-4"
            transform="matrix(0.529167,0,0,0.529167,85.279854,47.35815)"
-           ns6:version="1.13.0"
-           ns6:texconverter="pdflatex"
-           ns6:pdfconverter="inkscape"
-           ns6:text="$W^{(3)}$"
-           ns6:preamble="C:\Users\aliqu\AppData\Roaming\inkscape\extensions\textext\default_packages.tex"
-           ns6:scale="1.5"
-           ns6:alignment="middle center"
-           ns6:inkscapeversion="1.4.3"
-           ns6:jacobian_sqrt="0.529167">
+           ns1:version="1.13.0"
+           ns1:texconverter="pdflatex"
+           ns1:pdfconverter="inkscape"
+           ns1:text="$W^{(3)}$"
+           ns1:preamble="C:\Users\aliqu\AppData\Roaming\inkscape\extensions\textext\default_packages.tex"
+           ns1:scale="1.5"
+           ns1:alignment="middle center"
+           ns1:inkscapeversion="1.4.3"
+           ns1:jacobian_sqrt="0.529167">
           <defs
              id="defs6494" />
           <g
@@ -1091,15 +1092,15 @@
         <g
            id="g2399-9"
            transform="matrix(0.529167,0,0,0.529167,56.704853,52.120651)"
-           ns6:version="1.13.0"
-           ns6:texconverter="pdflatex"
-           ns6:pdfconverter="inkscape"
-           ns6:text="$W^{(2)}$"
-           ns6:preamble="C:\Users\aliqu\AppData\Roaming\inkscape\extensions\textext\default_packages.tex"
-           ns6:scale="1.5"
-           ns6:alignment="middle center"
-           ns6:inkscapeversion="1.4.3"
-           ns6:jacobian_sqrt="0.529167">
+           ns1:version="1.13.0"
+           ns1:texconverter="pdflatex"
+           ns1:pdfconverter="inkscape"
+           ns1:text="$W^{(2)}$"
+           ns1:preamble="C:\Users\aliqu\AppData\Roaming\inkscape\extensions\textext\default_packages.tex"
+           ns1:scale="1.5"
+           ns1:alignment="middle center"
+           ns1:inkscapeversion="1.4.3"
+           ns1:jacobian_sqrt="0.529167">
           <defs
              id="defs605" />
           <g
