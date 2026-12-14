@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   sodipodi:docname="learning.svg"
+   inkscape:version="1.0 (4035a4fb49, 2020-05-01)"
+   id="svg8"
+   version="1.1"
+   viewBox="0 0 90.4875 38.100001"
+   height="144"
+   width="342">
+  <defs
+     id="defs2">
+    <filter
+       inkscape:collect="always"
+       style="color-interpolation-filters:sRGB"
+       id="filter944"
+       x="-1.4164898e-05"
+       width="1.0000283"
+       y="-2.9788842e-05"
+       height="1.0000596">
+      <feGaussianBlur
+         inkscape:collect="always"
+         stdDeviation="5.5794023e-05"
+         id="feGaussianBlur946" />
+    </filter>
+  </defs>
+  <sodipodi:namedview
+     width="1152px"
+     inkscape:showpageshadow="false"
+     units="px"
+     showgrid="true"
+     inkscape:document-rotation="0"
+     inkscape:current-layer="g66"
+     inkscape:document-units="px"
+     inkscape:cy="78.018268"
+     inkscape:cx="161.13081"
+     inkscape:zoom="2.667976"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     borderopacity="1.0"
+     bordercolor="#666666"
+     pagecolor="#ffffff"
+     id="base"
+     lock-margins="true"
+     fit-margin-top="2"
+     fit-margin-left="2"
+     fit-margin-right="2"
+     fit-margin-bottom="2"
+     inkscape:snap-text-baseline="false"
+     inkscape:snap-center="true"
+     inkscape:snap-grids="true"
+     inkscape:window-width="1857"
+     inkscape:window-height="1057"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1">
+    <inkscape:grid
+       id="grid10"
+       type="xygrid"
+       empspacing="18" />
+  </sodipodi:namedview>
+  <metadata
+     id="metadata5">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     id="layer1"
+     inkscape:groupmode="layer"
+     inkscape:label="レイヤー 1">
+    <g
+       id="g66"
+       transform="translate(0,2.3812507)">
+      <text
+         xml:space="preserve"
+         style="font-size:4.9389px;line-height:125%;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         x="28.575001"
+         y="38.100002"
+         id="text4008-9"><tspan
+           sodipodi:role="line"
+           id="tspan4006-4"
+           x="28.575001"
+           y="38.100002"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:cmmib10;-inkscape-font-specification:cmmib10;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583px" /></text>
+      <text
+         id="text4918"
+         y="42.862499"
+         x="219.07501"
+         style="font-size:4.9389px;line-height:125%;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         xml:space="preserve"><tspan
+           style="stroke-width:0.264583px"
+           y="42.862499"
+           x="219.07501"
+           id="tspan4916"
+           sodipodi:role="line" /></text>
+      <text
+         id="text934"
+         y="8.6043272"
+         x="4.7625022"
+         style="font-size:4.93889px;line-height:1;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:center;text-anchor:middle;stroke-width:0.264583"
+         xml:space="preserve"><tspan
+           style="font-size:4.93889px;text-align:center;text-anchor:middle;stroke-width:0.264583"
+           y="8.6043272"
+           x="4.7625022"
+           id="tspan932"
+           sodipodi:role="line">問</tspan><tspan
+           id="tspan952"
+           style="font-size:4.93889px;text-align:center;text-anchor:middle;stroke-width:0.264583"
+           y="14.035177"
+           x="4.7625022"
+           sodipodi:role="line">題</tspan></text>
+      <text
+         id="text938"
+         y="8.6622038"
+         x="57.169292"
+         style="font-size:4.93889px;line-height:1;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:center;text-anchor:middle;stroke-width:0.264583;filter:url(#filter944)"
+         xml:space="preserve"><tspan
+           style="font-size:4.93889px;text-align:center;text-anchor:middle;opacity:0.997;stroke-width:0.264583"
+           y="8.6622038"
+           x="57.169292"
+           id="tspan936"
+           sodipodi:role="line">解</tspan><tspan
+           id="tspan954"
+           style="font-size:4.93889px;text-align:center;text-anchor:middle;opacity:0.997;stroke-width:0.264583"
+           y="14.093054"
+           x="57.169292"
+           sodipodi:role="line">答</tspan></text>
+      <text
+         id="text950"
+         y="8.4403381"
+         x="85.773209"
+         style="font-size:4.9389px;line-height:1;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:center;text-anchor:middle;stroke-width:0.264583"
+         xml:space="preserve"><tspan
+           style="text-align:center;text-anchor:middle;stroke-width:0.264583"
+           y="8.4403381"
+           x="85.773209"
+           id="tspan948"
+           sodipodi:role="line">正</tspan><tspan
+           id="tspan956"
+           style="text-align:center;text-anchor:middle;stroke-width:0.264583"
+           y="13.871199"
+           x="85.773209"
+           sodipodi:role="line">解</tspan></text>
+      <g
+         transform="translate(-85.725001,-23.812501)"
+         id="g973">
+        <text
+           id="text960"
+           y="29.822321"
+           x="116.51588"
+           style="font-size:4.23333px;line-height:1.1;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           xml:space="preserve"><tspan
+             style="font-size:4.23333px;text-align:center;text-anchor:middle;stroke-width:0.264583"
+             y="29.822321"
+             x="116.51588"
+             id="tspan958"
+             sodipodi:role="line">学習</tspan><tspan
+             id="tspan962"
+             style="font-size:4.23333px;text-align:center;text-anchor:middle;stroke-width:0.264583"
+             y="34.900661"
+             x="116.51588"
+             sodipodi:role="line">システム</tspan><tspan
+             id="tspan964"
+             style="font-size:4.23333px;text-align:center;text-anchor:middle;stroke-width:0.264583"
+             y="39.557327"
+             x="116.51588"
+             sodipodi:role="line">(AI)</tspan></text>
+        <rect
+           ry="4.7625003"
+           rx="4.7625003"
+           y="23.944792"
+           x="104.9073"
+           height="18.785418"
+           width="23.547918"
+           id="rect966"
+           style="opacity:0.997;fill:#595959;fill-opacity:0;stroke:#000000;stroke-width:0.264583;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      </g>
+      <path
+         id="path981"
+         d="M 8.4666619,7.1437489 H 13.229162 V 4.762499 l 4.76251,4.7624999 -4.76251,4.7625001 v -2.38125 H 8.4666619 V 7.1437489"
+         style="fill:#808080;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         id="path981-6"
+         d="m 44.450006,7.1437489 h 4.7625 V 4.762499 l 4.76251,4.7624999 -4.76251,4.7625001 v -2.38125 h -4.7625 V 7.1437489"
+         style="fill:#808080;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         sodipodi:nodetypes="ccccccsscccccssccccccccc"
+         d="m 65.087502,4.7624991 -4.7625,4.7625001 4.7625,4.7624998 v -2.38125 h 3.96875 V 23.8125 c 0,2.630256 -2.132244,3.175 -4.7625,3.175 H 38.100001 c -2.630256,0 -4.7625,-0.544744 -4.7625,-3.175 h 2.38125 l -4.7625,-4.233334 -4.7625,4.233334 h 2.38125 c 0,5.260512 4.264488,7.408333 9.525,7.408333 h 26.193751 c 5.260512,0 9.525,-2.147821 9.525,-7.408333 V 11.906249 h 3.96875 v 2.38125 l 4.7625,-4.7624998 -4.7625,-4.7625001 v 2.3812501 h -12.7 z"
+         style="fill:#808080;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         id="path981-6-9" />
+      <text
+         id="text1054"
+         y="6.2838531"
+         x="71.462303"
+         style="font-size:4.23333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:center;text-anchor:middle;stroke-width:0.264583"
+         xml:space="preserve"><tspan
+           style="font-size:4.23333px;text-align:center;text-anchor:middle;stroke-width:0.264583"
+           y="6.2838531"
+           x="71.462303"
+           id="tspan1052"
+           sodipodi:role="line">照合</tspan></text>
+      <text
+         id="text1096"
+         y="26.152407"
+         x="50.088932"
+         style="font-size:4.23333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:center;text-anchor:middle;stroke-width:0.264583"
+         xml:space="preserve"><tspan
+           style="font-size:4.23333px;text-align:center;text-anchor:middle;stroke-width:0.264583"
+           y="26.152407"
+           x="50.088932"
+           id="tspan1094"
+           sodipodi:role="line">学習 (=調整)</tspan></text>
+      <text
+         id="text1100"
+         y="35.214386"
+         x="50.212955"
+         style="font-size:4.23333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';text-align:center;text-anchor:middle;stroke-width:0.264583"
+         xml:space="preserve"><tspan
+           style="font-size:4.23333px;text-align:center;text-anchor:middle;stroke-width:0.264583"
+           y="35.214386"
+           x="50.212955"
+           id="tspan1098"
+           sodipodi:role="line">解答を正解に近づける</tspan></text>
+    </g>
+  </g>
+</svg>
