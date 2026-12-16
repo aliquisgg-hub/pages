@@ -1,6 +1,6 @@
 ---
 title: Sc387(1) 小テスト：意味ネットワーク 解
-last_modified: 2026-12-16 15:56:33 +09:00
+last_modified: 2026-12-16 16:17:56 +09:00
 
 html:
   embed_local_images: false
@@ -14,7 +14,7 @@ puppeteer:
 export_on_save:
   html: true
 ---
-## 小テスト：意味ネットワーク 解
+## 小テスト：意味ネットワーク の解
 ###### ![w:522](semnet3.svg)
 
 上の図のような意味ネットワークにおいて，下記の各々の命題を推論する際にたどられるリンクの数を答えなさい．

@@ -1,6 +1,6 @@
 ---
 title: Sc387(1) 小テスト：誤差逆伝播法 解
-last_modified: 2026-12-16 16:03:18 +09:00
+last_modified: 2026-12-16 16:17:56 +09:00
 
 html:
   embed_local_images: false
@@ -14,7 +14,7 @@ puppeteer:
 export_on_save:
   html: true
 ---
-## 小テスト：誤差逆伝播法 解
+## 小テスト：誤差逆伝播法 の解
 
 誤差逆伝播法の問題点の説明とその解決法を選びなさい．
 
