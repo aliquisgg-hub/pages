@@ -1,6 +1,6 @@
 ---
 title: Sc387(1) 小テスト：プロダクションシステム 解
-last_modified: 2026-12-16 16:17:56 +09:00
+last_modified: 2026-12-16 16:27:50 +09:00
 
 html:
   embed_local_images: false
