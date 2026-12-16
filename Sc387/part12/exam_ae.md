@@ -1,6 +1,6 @@
 ---
 title: Sc387(1) 小テスト：自己符号化器 解と解説
-last_modified: 2026-12-16 16:17:56 +09:00
+last_modified: 2026-12-16 16:29:53 +09:00
 
 html:
   embed_local_images: false
